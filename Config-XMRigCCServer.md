@@ -1,3 +1,4 @@
+```
 {
     "background": false,                            // true to run the cc-server in the background (no console)
     "colors": true,                                 // false to disable colored output
@@ -12,3 +13,4 @@
         "custom-dashboard" : "index.html"           // dashboard html file
     }
 }
+```
