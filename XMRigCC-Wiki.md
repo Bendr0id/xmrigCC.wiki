@@ -1,5 +1,4 @@
-XMRigCC Wiki
-
+# Find infos about building/config/howtos:
 
 * [Build Debian/Ubuntu](https://github.com/Bendr0id/xmrigCC/wiki/Build-Debian%5CUbuntu)
 
