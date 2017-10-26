@@ -1,3 +1,4 @@
+## XMRigCCServer Config
 ```
 {
     "background": false,                            // true to run the cc-server in the background (no console)
@@ -14,3 +15,13 @@
     }
 }
 ```
+
+## Client configs to publish
+
+* The miner specific config files have to be stored within the defined folder (defined in config_cc.json), or if not specified, the root folder of the xmrigCCServer.
+
+* The Client specific config filename has to be in the format "hostname_config.json" or if you defined an alternative worker-id "myworkername_config.json". 
+
+* If you dont provide a client specific config, the default_config.json is transfered to the client, if you trigger the "update" action. 
+
+* The client will be automatically restarted, when the config is applied.
