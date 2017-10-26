@@ -6,7 +6,7 @@ In this case just point the url to localhost like in the config below
 * XMRigDaemon will automatically connect every 10s to the XMRigCCServer and publish its results to it. 
 After that it will check for an outstanding command, which will be immediately executed
 
-## Config
+## XMRigDaemon config
 ```
 {
     "algo": "cryptonight",  // cryptonight (default) or cryptonight-lite
