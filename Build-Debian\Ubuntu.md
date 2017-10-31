@@ -17,7 +17,9 @@ make
 To genearte a static version of XMRigCCServer/-Daemon/-Miner please provide the following libs.
 Please replace with your lib-locations.
 
-```cmake . -DUV_LIBRARY=/usr/lib/x86_64-linux-gnu/libuv.a -DMHD_LIBRARY=/usr/lib/x86_64-linux-gnu/libmicrohttpd.a -DCURL_LIBRARY=/usr/lib/x86_64-linux-gnu/libcurl.a```
+```
+cmake . -DUV_LIBRARY=/usr/lib/x86_64-linux-gnu/libuv.a -DMHD_LIBRARY=/usr/lib/x86_64-linux-gnu/libmicrohttpd.a -DCURL_LIBRARY=/usr/lib/x86_64-linux-gnu/libcurl.a
+```
 
 Then just execute
 
