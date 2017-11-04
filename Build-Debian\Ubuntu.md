@@ -6,7 +6,7 @@ libmicrohttpd-dev libcurl4-gnutls-dev
 
 (or any other libcurl)
 
-git clone https://github.com/Bendr0id/xmrigCC.git
+git clone --recursive https://github.com/Bendr0id/xmrigCC.git
 
 cd xmrigCC
 cmake .
