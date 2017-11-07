@@ -2,11 +2,9 @@
 
 ```
 sudo apt-get install git build-essential cmake libuv1-dev \
-libmicrohttpd-dev libcurl4-gnutls-dev
+libmicrohttpd-dev
 
-(or any other libcurl)
-
-git clone --recursive https://github.com/Bendr0id/xmrigCC.git
+git clone https://github.com/Bendr0id/xmrigCC.git
 
 cd xmrigCC
 cmake .
