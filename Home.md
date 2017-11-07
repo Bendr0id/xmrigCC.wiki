@@ -1,6 +1,7 @@
 # XMRigCC Building/Configuration/Usage:
 
 * [Build Debian/Ubuntu](https://github.com/Bendr0id/xmrigCC/wiki/Build-Debian%5CUbuntu)
+* [Build Windows (XMRig Wiki)](https://github.com/xmrig/xmrig/wiki/Windows-Build)
 * [Docker image](https://github.com/Bendr0id/xmrigCC/wiki/Docker-image)
 
 * [Config XMRigCCServer](https://github.com/Bendr0id/xmrigCC/wiki/Config-XMRigCCServer)
