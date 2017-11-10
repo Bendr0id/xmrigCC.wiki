@@ -11,3 +11,4 @@
 * [XMRigCCServer API](https://github.com/Bendr0id/xmrigCC/wiki/XMRigCCServer-API)
 * [XMRigCCServer Dashboard](https://github.com/Bendr0id/xmrigCC/wiki/XMRigCCServer-Dashboard)
 
+* [Useful scripts](https://github.com/Bendr0id/xmrigCC/wiki/Useful-scripts)
