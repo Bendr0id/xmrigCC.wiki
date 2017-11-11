@@ -6,11 +6,9 @@
 
 ```
 yum groupinstall 'Development Tools'
-yum install libuv-devel libmicrohttpd-devel curl-devel
+yum install libuv-devel libmicrohttpd-devel
 
-(or any other libcurl)
-
-git clone --recursive https://github.com/Bendr0id/xmrigCC.git
+git clone https://github.com/Bendr0id/xmrigCC.git
 
 cd xmrigCC
 cmake .
