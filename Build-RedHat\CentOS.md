@@ -2,7 +2,7 @@
 
 # Requirements
 * CMake 3.0:  Make sure you have cmake-3.0.  If not then follow article at https://xinyustudio.wordpress.com/2014/06/18/how-to-install-cmake-3-0-on-centos-6-centos-7/ to get one. 
-* gcc 5.0 or above
+* gcc 5.0 or above (howto see gcc-7 below)
 
 ```
 yum groupinstall 'Development Tools'
