@@ -3,7 +3,19 @@
 # Requirements
 
 ### CMake 3.0
-* Follow article at https://xinyustudio.wordpress.com/2014/06/18/how-to-install-cmake-3-0-on-centos-6-centos-7/ to get one. 
+* Download http://www.cmake.org/files/v3.0/cmake-3.0.0.tar.gz
+
+```
+tar -zxvf cmake-3.0.0.tar.gz
+
+cd cmake-3.0.0
+
+./bootstrap
+
+gmake
+
+sudo gmake install
+```
 
 ### gcc 5.0 or above (gcc 7.0 has best performance)
 * Download file: https://ftp.gnu.org/gnu/gcc/gcc-7.2.0/gcc-7.2.0.tar.gz
