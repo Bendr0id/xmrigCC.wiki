@@ -56,3 +56,12 @@ cmake . -DCMAKE_C_COMPILER=gcc-7 -DCMAKE_CXX_COMPILER=g++-7
 make -j 4
 ```
 
+## Static build
+
+To build xmrigDaemon and xmrigMiner in a static way:
+
+`cmake . -DUV_LIBRARY=/usr/lib/x86_64-linux-gnu/libuv.a -DWITH_CC_SERVER=OFF -DWITH_HTTPD=OFF`
+
+Please replace "UV_LIBRARY" with the path to your static "libuv.a".
+
+Static build of XMRigCCServer is currently not supported.
