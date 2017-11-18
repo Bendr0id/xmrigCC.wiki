@@ -29,8 +29,10 @@ When run cmake manually specify C and C++ compiler:
 
 To build xmrigDaemon and xmrigMiner in a static way:
 
-`cmake . -DUV_LIBRARY=/usr/lib/x86_64-linux-gnu/libuv.a -DWITH_CC_SERVER=OFF -DWITH_HTTPD=OFF`
+```
+cmake . -DUV_LIBRARY=/usr/lib/x86_64-linux-gnu/libuv.a -DWITH_CC_SERVER=OFF -DWITH_HTTPD=OFF
+```
 
-Please replace "UV_LIBRARY" with the path to your static "libuv.a".
+Please replace "UV_LIBRARY" path with the path to your static "libuv.a".
 
 Static build of XMRigCCServer is currently not supported.
