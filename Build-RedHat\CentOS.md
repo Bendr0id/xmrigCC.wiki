@@ -61,6 +61,8 @@ make -j 4
 To build xmrigDaemon and xmrigMiner in a static way:
 
 ```
+yum install libuv-static
+
 cmake . -DUV_LIBRARY=/usr/lib/x86_64-linux-gnu/libuv.a -DWITH_CC_SERVER=OFF -DWITH_HTTPD=OFF
 ```
 
