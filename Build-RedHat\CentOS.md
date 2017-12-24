@@ -2,7 +2,11 @@
 
 # Requirements
 
-### CMake 3.0
+### CMake 2.8+
+* `yum install cmake`
+
+**OR**
+
 * Download http://www.cmake.org/files/v3.0/cmake-3.0.0.tar.gz
 
 ```
