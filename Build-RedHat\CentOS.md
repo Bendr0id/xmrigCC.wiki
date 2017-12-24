@@ -25,7 +25,7 @@ sudo gmake install
 * Download file: https://ftp.gnu.org/gnu/gcc/gcc-7.2.0/gcc-7.2.0.tar.gz
 
 ```
-yum install libmpc-devel mpfr-devel gmp-devel
+yum install libmpc-devel mpfr-devel gmp-devel libz-devel
 
 tar xvfz gcc-7.2.0.tar.gz
 
