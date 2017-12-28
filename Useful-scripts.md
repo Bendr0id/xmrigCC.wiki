@@ -10,10 +10,11 @@ done
 ```
 
 # Script to get a list of all miners
-
+```
 #!/bin/bash
 baseUrl="http://admin:pass@localhost:3344"
 
 curl "$baseUrl/admin/getClientStatusList" --silent | awk -F"[,:}]" '{for(i=1;i<=NF;i++){if($i~/\042'client_id'\042/){print $(i+1)}}}' | tr -d '"' | sed -n ${num}p | while read -r line ; do
         echo $line
 done
+```
