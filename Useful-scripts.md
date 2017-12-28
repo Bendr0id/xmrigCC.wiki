@@ -1,4 +1,4 @@
-# Script to set a command for all clients
+# Script to set a command for all miners
 ```
 #!/bin/bash
 baseUrl="http://admin:pass@localhost:3344"
@@ -8,3 +8,12 @@ curl "$baseUrl/admin/getClientStatusList" --silent | awk -F"[,:}]" '{for(i=1;i<=
         curl -H "Content-Type: application/json" -X POST -d '{"control_command":{"command":"'$command'"}}' "$baseUrl/admin/setClientCommand?clientId=$line"
 done
 ```
+
+# Script to get a list of all miners
+
+#!/bin/bash
+baseUrl="http://admin:pass@localhost:3344"
+
+curl "$baseUrl/admin/getClientStatusList" --silent | awk -F"[,:}]" '{for(i=1;i<=NF;i++){if($i~/\042'client_id'\042/){print $(i+1)}}}' | tr -d '"' | sed -n ${num}p | while read -r line ; do
+        echo $line
+done
