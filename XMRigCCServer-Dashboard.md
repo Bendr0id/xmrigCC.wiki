@@ -1,5 +1,5 @@
 # XMRigCC Dashboard
-![XMRigCC Dashboard](https://i.imgur.com/4UXFMVf.png)
+![XMRigCC Dashboard](https://i.imgur.com/VwJaf26.png)
 
 **Don't open the index.html in your Browser. It will not work!**
 
