@@ -18,3 +18,22 @@ curl "$baseUrl/admin/getClientStatusList" --silent | awk -F"[,:}]" '{for(i=1;i<=
         echo $line
 done
 ```
+# Linux systemd script for autostart
+Create file /lib/systemd/system/xmrigcc.service (don't forget to change /path/to/your/xmrigDaemon)
+```
+[Unit]
+Description=xmrigCC Daemon
+
+[Service]
+ExecStart=/path/to/your/xmrigDaemon
+StandardOutput=null
+
+[Install]
+WantedBy=multi-user.target
+Alias=xmrigcc.service
+```
+Then execute this commands to enable and start the service:
+```
+systemctl enable xmrigcc.service
+systemctl start xmrigcc.service
+```
