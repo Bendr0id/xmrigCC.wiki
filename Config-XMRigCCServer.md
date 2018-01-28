@@ -11,7 +11,7 @@
 ## XMRigCCServer config
 ```
 {
-    "background": false,                            // true to run the cc-server in the background (no console)
+    "background": false,                            // true to run the cc-server in the background (no console (Windows only))
     "colors": true,                                 // false to disable colored output
     "log-file": null,                               // log all output to a file
     "syslog": false,                                // use system log for output messages
