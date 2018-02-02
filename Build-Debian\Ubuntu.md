@@ -1,8 +1,7 @@
 ## Building
 
 ```
-sudo apt-get install git build-essential cmake libuv1-dev \
-libmicrohttpd-dev
+sudo apt-get install git build-essential cmake libuv1-dev libmicrohttpd-dev
 
 git clone https://github.com/Bendr0id/xmrigCC.git
 
