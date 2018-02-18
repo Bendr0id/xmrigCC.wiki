@@ -22,4 +22,4 @@
 
 ### Servers asks for "Please configure a Dashboard"
 * Add full path to "custom-dashboard" in config_cc.json, for example:
-' "custom-dashboard" : "/opt/xmrigCC/index.html"           // dashboard html file '
+    ` "custom-dashboard" : "/opt/xmrigCC/index.html"           // dashboard html file `
