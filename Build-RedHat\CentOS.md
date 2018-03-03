@@ -2,8 +2,8 @@
 
 # Requirements
 
-### CMake 2.8+
-* `yum install cmake`
+### CMake 3.0+
+* `yum install cmake3`
 
 **OR**
 
