@@ -2,7 +2,7 @@
 
 * [Build Debian/Ubuntu](https://github.com/Bendr0id/xmrigCC/wiki/Build-Debian%5CUbuntu)
 * [Build RedHat/CentOS](https://github.com/Bendr0id/xmrigCC/wiki/Build-RedHat%5CCentOS)
-* [Build Windows (XMRig Wiki)](https://github.com/Bendr0id/xmrigCC/wiki/Build-Windows)
+* [Build Windows](https://github.com/Bendr0id/xmrigCC/wiki/Build-Windows)
 * [Common issues](https://github.com/Bendr0id/xmrigCC/wiki/Common-issues)
 * [Docker image](https://github.com/Bendr0id/xmrigCC/wiki/Docker-image)
 
