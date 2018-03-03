@@ -45,7 +45,7 @@ yum groupinstall 'Development Tools'
 
 yum install epel-release
 
-yum install libuv-devel libmicrohttpd-devel
+yum install libuv-devel libmicrohttpd-devel openssl-devel
 ```
 
 # Building XMRigCC
