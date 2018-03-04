@@ -48,6 +48,10 @@ Please replace:
 - **"OPENSSL_SSL_LIBRARY"** path with the path to your static "libssl.a".
 - **"OPENSSL_CRYPTO_LIBRARY"** path with the path to your static "libcrypto.a".
 
+
+**Static build of XMRigCCServer is currently not supported.**
+
+
 ## Additional CMake options:
 
 `-DWITH_LIBCPUID=ON/OFF`  to "Use Libcpuid" (default=ON)
@@ -61,7 +65,3 @@ Please replace:
 `-DWITH_CC_SERVER=ON/OFF` for building "CC Server" (default=ON)
 
 `-DWITH_TLS=ON/OFF`       for "TLS support" (default=ON)
-
-
-
-**Static build of XMRigCCServer is currently not supported.**
