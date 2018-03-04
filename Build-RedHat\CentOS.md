@@ -1,15 +1,18 @@
-## Building
-
 # Requirements
 
 ### CMake 3.0+
-* `yum install cmake3`
+```
+yum install cmake3`
+```
 
 **OR**
 
-* Download http://www.cmake.org/files/v3.0/cmake-3.0.0.tar.gz
 
 ```
+yum install wget
+
+wget http://www.cmake.org/files/v3.0/cmake-3.0.0.tar.gz
+
 tar -zxvf cmake-3.0.0.tar.gz
 
 cd cmake-3.0.0
@@ -22,10 +25,19 @@ sudo gmake install
 ```
 
 ### gcc 5.0 or above (gcc 7.0 has best performance)
-* Download file: https://ftp.gnu.org/gnu/gcc/gcc-7.2.0/gcc-7.2.0.tar.gz
 
 ```
 yum install libmpc-devel mpfr-devel gmp-devel libz-devel
+
+yum groupinstall 'Development Tools'
+```
+
+Optional build GCC 7:
+
+```
+yum install wget
+
+wget https://ftp.gnu.org/gnu/gcc/gcc-7.2.0/gcc-7.2.0.tar.gz
 
 tar xvfz gcc-7.2.0.tar.gz
 
@@ -33,7 +45,7 @@ cd gcc-7.2.0
 
 ./configure --with-system-zlib --disable-multilib --enable-languages=c,c++
 
-make -j 4
+make -j
 
 make install
 ```
@@ -41,8 +53,6 @@ make install
 ### Install dependencies
 
 ```
-yum groupinstall 'Development Tools'
-
 yum install epel-release
 
 yum install libuv-devel libmicrohttpd-devel openssl-devel
@@ -57,7 +67,7 @@ cd xmrigCC
 # or any other gcc-* you installed (has to be >= 5.0)
 cmake . -DCMAKE_C_COMPILER=gcc-7 -DCMAKE_CXX_COMPILER=g++-7
 
-make -j 4
+make -j
 ```
 
 ## Static build
