@@ -62,6 +62,8 @@ make -j 4
 
 ## Static build
 
+**NEEDS updated for TLS -> will be updated soon**
+
 To build xmrigDaemon and xmrigMiner in a static way:
 
 ```
