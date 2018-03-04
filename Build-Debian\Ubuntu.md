@@ -30,6 +30,7 @@ The build requires CMake 3.0+. If the default cmake of your distribution is olde
 
 ```
 ...
+
 sudo apt-get install cmake3
 cmake3 .
 ```
