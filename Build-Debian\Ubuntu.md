@@ -1,7 +1,7 @@
 ## Building
 
 ```
-sudo apt-get install git build-essential cmake libuv1-dev libmicrohttpd-dev
+sudo apt-get install git build-essential cmake libuv1-dev libmicrohttpd-dev libssl-dev
 
 git clone https://github.com/Bendr0id/xmrigCC.git
 
@@ -25,6 +25,8 @@ When run cmake manually specify C and C++ compiler:
 `cmake . -DCMAKE_C_COMPILER=gcc-7 -DCMAKE_CXX_COMPILER=g++-7`
 
 ## Static build
+
+**NEEDS updated for TLS -> will be updated soon**
 
 To build xmrigDaemon and xmrigMiner in a static way:
 
