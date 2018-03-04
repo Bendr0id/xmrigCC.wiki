@@ -65,7 +65,7 @@ git clone https://github.com/Bendr0id/xmrigCC.git
 cd xmrigCC
 
 # or any other gcc-* you installed (has to be >= 5.0)
-cmake . -DCMAKE_C_COMPILER=gcc-7 -DCMAKE_CXX_COMPILER=g++-7
+cmake3 . -DCMAKE_C_COMPILER=gcc-7 -DCMAKE_CXX_COMPILER=g++-7
 
 make -j
 ```
@@ -79,7 +79,7 @@ To build xmrigDaemon and xmrigMiner in a static way:
 ```
 yum install libuv-static
 
-cmake . -DUV_LIBRARY=/usr/lib/x86_64-linux-gnu/libuv.a -DWITH_CC_SERVER=OFF -DWITH_HTTPD=OFF
+cmake3 . -DUV_LIBRARY=/usr/lib/x86_64-linux-gnu/libuv.a -DWITH_CC_SERVER=OFF -DWITH_HTTPD=OFF
 ```
 
 Please replace "UV_LIBRARY" path with the path to your static "libuv.a".
