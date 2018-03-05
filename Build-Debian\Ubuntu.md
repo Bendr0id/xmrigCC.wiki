@@ -29,11 +29,8 @@ The build requires CMake 3.0+. If the default cmake of your distribution is olde
 
 ```
 git clone https://github.com/Bendr0id/xmrigCC.git
-
 cd xmrigCC
-
 cmake .
-
 make
 ```
 
