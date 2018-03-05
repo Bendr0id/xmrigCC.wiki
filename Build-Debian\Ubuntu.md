@@ -1,16 +1,12 @@
-## Building
+## Build dependencides
 
 ```
-sudo apt-get install git build-essential cmake libuv1-dev libmicrohttpd-dev libssl-dev
+yum install epel-release
 
-git clone https://github.com/Bendr0id/xmrigCC.git
-
-cd xmrigCC
-cmake .
-make
+yum install libuv-devel libmicrohttpd-devel openssl-devel wget
 ```
 
-### gcc 7.1
+### Optional gcc 7.1
 
 Optionally you can use gcc 7 to small performance increase.
 
@@ -28,11 +24,19 @@ When run cmake manually specify C and C++ compiler:
 
 The build requires CMake 3.0+. If the default cmake of your distribution is older try to install the cmake3 package and use cmake3 command instead.
 
-```
-...
+`sudo apt-get install cmake3`
 
-sudo apt-get install cmake3
-cmake3 .
+
+## Bulding XMRigCC
+
+```
+sudo apt-get install git build-essential cmake libuv1-dev libmicrohttpd-dev libssl-dev
+
+git clone https://github.com/Bendr0id/xmrigCC.git
+
+cd xmrigCC
+cmake .
+make
 ```
 
 
