@@ -1,9 +1,7 @@
 ## Build dependencides
 
 ```
-yum install epel-release
-
-yum install libuv-devel libmicrohttpd-devel openssl-devel wget
+sudo apt-get install git build-essential cmake libuv1-dev libmicrohttpd-dev libssl-dev
 ```
 
 ### Optional gcc 7.1
@@ -30,8 +28,6 @@ The build requires CMake 3.0+. If the default cmake of your distribution is olde
 ## Bulding XMRigCC
 
 ```
-sudo apt-get install git build-essential cmake libuv1-dev libmicrohttpd-dev libssl-dev
-
 git clone https://github.com/Bendr0id/xmrigCC.git
 
 cd xmrigCC
