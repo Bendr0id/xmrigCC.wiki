@@ -2,7 +2,6 @@
 
 ```
 yum install libmpc-devel mpfr-devel gmp-devel libz-devel wget
-
 yum groupinstall 'Development Tools'
 ```
 
@@ -15,15 +14,10 @@ yum install cmake3`
 
 ```
 wget http://www.cmake.org/files/v3.0/cmake-3.0.0.tar.gz
-
 tar -zxvf cmake-3.0.0.tar.gz
-
 cd cmake-3.0.0
-
 ./bootstrap
-
 gmake
-
 sudo gmake install
 ```
 
@@ -31,15 +25,10 @@ sudo gmake install
 
 ```
 wget https://github.com/openssl/openssl/archive/OpenSSL_1_0_2n.tar.gz
-
 tar xvfz OpenSSL_1_0_2n.tar.gz 
-
 cd openssl-OpenSSL_1_0_2n/
-
 ./config --prefix=/usr/local/openssl --openssldir=/usr/local/openssl
-
 make -j
-
 make install
 ```
 
@@ -48,15 +37,10 @@ make install
 
 ```
 wget https://ftp.gnu.org/gnu/gcc/gcc-7.2.0/gcc-7.2.0.tar.gz
-
 tar xvfz gcc-7.2.0.tar.gz
-
 cd gcc-7.2.0
-
 ./configure --with-system-zlib --disable-multilib --enable-languages=c,c++
-
 make -j
-
 make install
 ```
 
@@ -69,11 +53,8 @@ When run cmake manually specify C and C++ compiler:
 
 ```
 git clone https://github.com/Bendr0id/xmrigCC.git
-
 cd xmrigCC
-
 cmake3 .
-
 make -j
 ```
 
