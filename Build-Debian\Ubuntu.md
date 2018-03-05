@@ -4,7 +4,7 @@
 sudo apt-get install git build-essential cmake libuv1-dev libmicrohttpd-dev libssl-dev
 ```
 
-### Optional gcc 7.1
+### Optional gcc 7.1 (better performance)
 
 Optionally you can use gcc 7 to small performance increase.
 
@@ -31,7 +31,9 @@ The build requires CMake 3.0+. If the default cmake of your distribution is olde
 git clone https://github.com/Bendr0id/xmrigCC.git
 
 cd xmrigCC
+
 cmake .
+
 make
 ```
 
