@@ -1,4 +1,10 @@
-# Requirements
+## Build dependencides
+
+```
+yum install libmpc-devel mpfr-devel gmp-devel libz-devel wget
+
+yum groupinstall 'Development Tools'
+```
 
 ### CMake 3.0+
 ```
@@ -7,10 +13,7 @@ yum install cmake3`
 
 **OR**
 
-
 ```
-yum install wget
-
 wget http://www.cmake.org/files/v3.0/cmake-3.0.0.tar.gz
 
 tar -zxvf cmake-3.0.0.tar.gz
@@ -24,19 +27,26 @@ gmake
 sudo gmake install
 ```
 
-### gcc 5.0 or above (gcc 7.0 has best performance)
+### OpenSSL
 
 ```
-yum install libmpc-devel mpfr-devel gmp-devel libz-devel
+wget https://github.com/openssl/openssl/archive/OpenSSL_1_0_2n.tar.gz
 
-yum groupinstall 'Development Tools'
+tar xvfz OpenSSL_1_0_2n.tar.gz 
+
+cd openssl-OpenSSL_1_0_2n/
+
+./config --prefix=/usr/local/openssl --openssldir=/usr/local/openssl
+
+make -j
+
+make install
 ```
 
-Optional build GCC 7:
+
+### Optional GCC 7 (better performance)
 
 ```
-yum install wget
-
 wget https://ftp.gnu.org/gnu/gcc/gcc-7.2.0/gcc-7.2.0.tar.gz
 
 tar xvfz gcc-7.2.0.tar.gz
@@ -50,38 +60,53 @@ make -j
 make install
 ```
 
-### Install dependencies
+When run cmake manually specify C and C++ compiler:
 
-```
-yum install epel-release
+`cmake3 . -DCMAKE_C_COMPILER=gcc-7 -DCMAKE_CXX_COMPILER=g++-7`
 
-yum install libuv-devel libmicrohttpd-devel openssl-devel
-```
 
-# Building XMRigCC
+## Building XMRigCC
+
 ```
 git clone https://github.com/Bendr0id/xmrigCC.git
 
 cd xmrigCC
 
-# or any other gcc-* you installed (has to be >= 5.0)
-cmake3 . -DCMAKE_C_COMPILER=gcc-7 -DCMAKE_CXX_COMPILER=g++-7
+cmake3 .
 
 make -j
 ```
 
-## Static build
-
-**NEEDS updated for TLS -> will be updated soon**
+### Static build
 
 To build xmrigDaemon and xmrigMiner in a static way:
 
 ```
 yum install libuv-static
 
-cmake3 . -DUV_LIBRARY=/usr/lib/x86_64-linux-gnu/libuv.a -DWITH_CC_SERVER=OFF -DWITH_HTTPD=OFF
+cmake3 . -DCMAKE_C_COMPILER=/usr/local/bin/gcc -DCMAKE_CXX_COMPILER=/usr/local/bin/g++ -DUV_LIBRARY=/root/libuv/.libs/libuv.a -DOPENSSL_ROOT_DIR=/usr/local/openssl/ -DWITH_CC_SERVER=OFF -DWITH_HTTPD=OFF
 ```
 
-Please replace "UV_LIBRARY" path with the path to your static "libuv.a".
 
-Static build of XMRigCCServer is currently not supported.
+Please replace:
+- **"UV_LIBRARY"** path with the path to your static "libuv.a".
+- **"OPENSSL_SSL_LIBRARY"** path with the path to your static "libssl.a".
+- **"OPENSSL_CRYPTO_LIBRARY"** path with the path to your static "libcrypto.a".
+
+
+**Static build of XMRigCCServer is currently not supported.**
+
+
+## Additional CMake options:
+
+`-DWITH_LIBCPUID=ON/OFF`  to "Use Libcpuid" (default=ON)
+
+`-DWITH_AEON=ON/OFF`      for "CryptoNight-Lite support" (default=ON)
+
+`-DWITH_HTTPD=ON/OFF`     for "HTTP REST API" (default=OFF)
+
+`-DWITH_CC_CLIENT=ON/OFF` for building "CC Client" (default=ON)
+
+`-DWITH_CC_SERVER=ON/OFF` for building "CC Server" (default=ON)
+
+`-DWITH_TLS=ON/OFF`       for "TLS support" (default=ON)
