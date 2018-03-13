@@ -1,1 +1,105 @@
-TBD .. in progress
+# General Info
+
+You can build either with Microsoft Visual Studio 2015/2017 **or** MSYS2.
+
+Some infos to help you to choose the right build system:
+
+* 64-bit VS builds seem to be faster then MSYS2 builds
+* 32-bit MSYS2 builds have better performance then the VS build, but its much slower then any 64-bit build
+* VS builds have dependencies to VC++ Redistributable which has to be installed on any miner
+* MSYS2 build have NO dependency
+
+## Requirements
+
+**Prebuild dependencies:**
+
+https://github.com/Bendr0id/xmrigCC-deps/releases/download/v1/xmrigCC-deps.zip
+
+**Visual Studio 2017:**
+
+https://www.visualstudio.com/de/downloads/
+
+**MSYS2:**
+
+https://www.msys2.org/
+
+## 64-bit build with MSYS2
+
+After starting **mingw64.exe** install the following packages:
+
+```
+pacman -Sy
+pacman -S mingw-w64-x86_64-gcc
+pacman -S make
+pacman -S mingw-w64-x86_64-cmake
+pacman -S mingw-w64-x86_64-pkg-config
+```
+
+Go to the source folder and execute:
+
+```
+cmake . -G "Unix Makefiles" -DUV_INCLUDE_DIR="c:\xmrigCC-deps\gcc\libuv\x64\include" -DUV_LIBRARY="c:\xmrigCC-deps\gcc\libuv\x64\lib\libuv.a" -DMHD_INCLUDE_DIR="c:\xmrigCC-deps\gcc\libmicrohttpd\x64\include" -DMHD_LIBRARY="c:\xmrigCC-deps\gcc\libmicrohttpd\x64\lib\libmicrohttpd.a" -DOPENSSL_INCLUDE_DIR="c:\xmrigCC-deps\gcc\openssl\x64\include" -DOPENSSL_ROOT_DIR="c:\xmrigCC-deps\gcc\openssl\x64\lib"
+make -j
+```
+
+Please replace `xmrigCC-deps` with the folder where you extracted the dependencies or with your own library files.
+
+## 32-bit build with MSYS2
+
+
+After starting **mingw32.exe** install the following packages:
+
+```
+pacman -Sy
+pacman -S mingw-w64-i686-gcc
+pacman -S make
+pacman -S mingw-w64-i686-cmake
+pacman -S mingw-w64-i686-pkg-config
+```
+
+Go to the source folder and execute:
+
+```
+cmake . -G "Unix Makefiles" -DUV_INCLUDE_DIR="c:\xmrigCC-deps\gcc\libuv\x86\include" -DUV_LIBRARY="c:\xmrigCC-deps\gcc\libuv\x86\lib\libuv.a" -DMHD_INCLUDE_DIR="c:\xmrigCC-deps\gcc\libmicrohttpd\x86\include" -DMHD_LIBRARY="c:\xmrigCC-deps\gcc\libmicrohttpd\x86\lib\libmicrohttpd.a" -DOPENSSL_INCLUDE_DIR="c:\xmrigCC-deps\gcc\openssl\x86\include" -DOPENSSL_ROOT_DIR="c:\xmrigCC-deps\gcc\openssl\x86\lib"
+make -j
+```
+
+Please replace `xmrigCC-deps` with the folder where you extracted the dependencies or with your own library files.
+
+
+## Microsoft Visual Studio 2017
+
+After starting command prompt execute:
+
+```
+call "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\Tools\VsMSBuildCmd.bat"
+```
+
+Go to the source folder and execute:
+
+```
+mkdir build
+cd build
+set CMAKE_PREFIX_PATH=c:\xmrigCC-deps\msvc2017\libuv\x64\;c:\xmrigCC-deps\msvc2017\libmicrohttpd\x64\;c:\xmrigCC-deps\msvc2017\openssl\x64\
+cmake -G "Visual Studio 15 2017 Win64" -T v141,host=x64 ..
+msbuild xmrig.sln /p:Configuration=Release
+```
+
+
+Please replace `xmrigCC-deps` with the folder where you extracted the dependencies or with your own library files.
+
+
+
+## Additional CMake options:
+
+`-DWITH_LIBCPUID=ON/OFF`  to "Use Libcpuid" (default=ON)
+
+`-DWITH_AEON=ON/OFF`      for "CryptoNight-Lite support" (default=ON)
+
+`-DWITH_HTTPD=ON/OFF`     for "HTTP REST API" (default=OFF)
+
+`-DWITH_CC_CLIENT=ON/OFF` for building "CC Client" (default=ON)
+
+`-DWITH_CC_SERVER=ON/OFF` for building "CC Server" (default=ON)
+
+`-DWITH_TLS=ON/OFF`       for "TLS support" (default=ON)
