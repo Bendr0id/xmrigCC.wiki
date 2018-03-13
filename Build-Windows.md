@@ -1,6 +1,6 @@
 # General Info
 
-You can build either with Microsoft Visual Studio 2015/2017 **or** MSYS2.
+You can build either with **Microsoft Visual Studio 2015/2017** or **MSYS2**.
 
 Some infos to help you to choose the right build system:
 
