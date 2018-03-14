@@ -17,7 +17,7 @@ https://github.com/Bendr0id/xmrigCC-deps/releases/download/v1/xmrigCC-deps.zip
 
 **Visual Studio 2017:**
 
-https://www.visualstudio.com/de/downloads/
+https://www.visualstudio.com/en/downloads/
 
 **MSYS2:**
 
