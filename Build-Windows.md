@@ -15,6 +15,10 @@ Some infos to help you to choose the right build system:
 
 https://github.com/Bendr0id/xmrigCC-deps/releases/download/v1/xmrigCC-deps.zip
 
+**CMake**
+
+https://cmake.org/download/
+
 **Visual Studio 2017:**
 
 https://www.visualstudio.com/en/downloads/
