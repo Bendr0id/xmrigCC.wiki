@@ -35,7 +35,7 @@ make
 ```
 
 
-### Static build
+### Optional: Static build
 
 To build xmrigDaemon and xmrigMiner in a static way including TLS:
 
