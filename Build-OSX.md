@@ -7,8 +7,9 @@
 ***
 
 ## Install Homebrew and dependencies:  
-`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-`  
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```  
 * **gcc**, **CMake** and **libuv** are mandatory, OpenSSL and libmicrohttpd are optional (for TLS and API support)
 
 `brew install gcc cmake libuv openssl libmicrohttpd`
