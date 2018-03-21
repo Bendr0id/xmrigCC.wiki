@@ -37,6 +37,7 @@ pacman -S mingw-w64-x86_64-gcc
 pacman -S make
 pacman -S mingw-w64-x86_64-cmake
 pacman -S mingw-w64-x86_64-pkg-config
+pacman -Syu
 ```
 
 Go to the source folder and execute:
@@ -59,6 +60,7 @@ pacman -S mingw-w64-i686-gcc
 pacman -S make
 pacman -S mingw-w64-i686-cmake
 pacman -S mingw-w64-i686-pkg-config
+pacman -Syu
 ```
 
 Go to the source folder and execute:
