@@ -18,7 +18,10 @@
 ### HUGE PAGES unavailable (Linux)
 * Before starting XMRigDaemon set huge pages
 
-    `sudo sysctl -w vm.nr_hugepages=128`
+```
+sudo echo 'vm.nr_hugepages=128' >> /etc/sysctl.conf
+sudo sysctl -p
+```
 
 ### Servers asks for "Please configure a Dashboard"
 * Add full path to "custom-dashboard" in config_cc.json, for example:
