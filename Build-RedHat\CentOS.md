@@ -3,6 +3,8 @@
 ```
 yum install libmpc-devel mpfr-devel gmp-devel libz-devel wget
 yum groupinstall 'Development Tools'
+yum install epel-release
+yum install libuv-devel libmicrohttpd-devel
 ```
 
 ### CMake 3.0+
