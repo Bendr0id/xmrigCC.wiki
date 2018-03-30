@@ -1,7 +1,7 @@
 ## Build dependencides
 
 ```
-yum install libmpc-devel mpfr-devel gmp-devel libz-devel wget
+yum install libmpc-devel mpfr-devel gmp-devel libz-devel wget zlib-devel
 yum groupinstall 'Development Tools'
 yum install epel-release
 yum install libuv-devel libmicrohttpd-devel
@@ -9,7 +9,7 @@ yum install libuv-devel libmicrohttpd-devel
 
 ### CMake 3.0+
 ```
-yum install cmake3`
+yum install cmake3
 ```
 
 **OR**
