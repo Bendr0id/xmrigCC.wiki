@@ -7,7 +7,7 @@ Some infos to help you to choose the right build system:
 * 64-bit VS builds seem to be faster then MSYS2 builds
 * 32-bit MSYS2 builds have better performance then the VS build, but its much slower then any 64-bit build
 * VS builds have dependencies to VC++ Redistributable which has to be installed on any miner
-* MSYS2 build have NO dependency
+* MSYS2 builds have NO dependency
 
 ## Requirements
 
