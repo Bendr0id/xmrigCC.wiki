@@ -10,9 +10,9 @@
 ```
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```  
-* **gcc**, **CMake** and **libuv** are mandatory, OpenSSL and libmicrohttpd are optional (for TLS and API support)
+* **gcc**, **CMake**, **libuv** and **boost** are mandatory, OpenSSL and libmicrohttpd are optional (for TLS and API support)
 
-`brew install gcc cmake libuv openssl libmicrohttpd`
+`brew install gcc cmake libuv openssl libmicrohttpd boost`
 
 ## Building XMRigCC:  
 ```
@@ -24,7 +24,7 @@ make
 
 ### Optional: Static build
 ```
-cmake .. -DUV_LIBRARY=/usr/local/lib/libuv.a -DOPENSSL_SSL_LIBRARY=/usr/local/opt/openssl/lib/libssl.a -DOPENSSL_CRYPTO_LIBRARY=/usr/local/opt/openssl/lib/libcrypto.a -DWITH_CC_SERVER=OFF -DWITH_HTTPD=OFF
+cmake .. -DUV_LIBRARY=/usr/local/lib/libuv.a -DOPENSSL_SSL_LIBRARY=/usr/local/opt/openssl/lib/libssl.a -DOPENSSL_CRYPTO_LIBRARY=/usr/local/opt/openssl/lib/libcrypto.a -DBOOST_ROOT=/usr/local/lib -DWITH_CC_SERVER=ON -DWITH_HTTPD=OFF
 ```
 
 Please replace:
@@ -32,6 +32,7 @@ Please replace:
 * "UV_LIBRARY" path with the path to your static "libuv.a". (default location is above)
 * "OPENSSL_SSL_LIBRARY" path with the path to your static "libssl.a". (default location is above)
 * "OPENSSL_CRYPTO_LIBRARY" path with the path to your static "libcrypto.a". (default location is above)  
+* "BOOST_ROOT" path with the path to directory with BOOST libraries (symlinks pointing to latest installed version are inside /usr/local/lib)
 
 *Static build of XMRigCCServer is currently not supported.*
 
