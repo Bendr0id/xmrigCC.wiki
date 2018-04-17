@@ -74,7 +74,7 @@ Please replace:
 - **"BOOST_ROOT"** path with the path where you builded boost.
 
 
-### Optional: Static build
+### Optional: Static build (XMRigMiner and XMRigDaemon only)
 
 To build xmrigDaemon and xmrigMiner in a static way:
 
