@@ -39,8 +39,6 @@ Please replace:
 ## Additional CMake options:
 `-DWITH_LIBCPUID=ON/OFF` to "Use Libcpuid" (default=ON)
 
-`-DWITH_AEON=ON/OFF` for "CryptoNight-Lite support" (default=ON)
-
 `-DWITH_HTTPD=ON/OFF` for "HTTP REST API" (default=OFF)
 
 `-DWITH_CC_CLIENT=ON/OFF` for building "CC Client" (default=ON)
