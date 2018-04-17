@@ -15,15 +15,15 @@ Some infos to help you to choose the right build system:
 
 https://github.com/Bendr0id/xmrigCC-deps/releases/download/v1/xmrigCC-deps.zip
 
-**CMake 3.11+ (Needed for MVSC Builds):**
+**CMake 3.11+ (Needed for MSVC Builds):**
 
 https://cmake.org/download/
 
-**Visual Studio 2017 (Needed for MVSC Builds):**
+**Visual Studio 2017 (Needed for MSVC Builds):**
 
 https://www.visualstudio.com/en/downloads/
 
-**Boost (Needed for MVSC Builds):**
+**Boost (Needed for MSVC Builds):**
 
 https://dl.bintray.com/boostorg/release/1.67.0/binaries/boost_1_67_0-msvc-14.1-64.exe
 
