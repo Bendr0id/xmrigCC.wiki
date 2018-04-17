@@ -1,7 +1,7 @@
 ## Build dependencides
 
 ```
-sudo apt-get install git build-essential cmake libuv1-dev libmicrohttpd-dev libssl-dev wget
+sudo apt-get install git build-essential cmake libuv1-dev libmicrohttpd-dev libssl-dev
 ```
 
 ### Optional gcc 7.1 (better performance)
@@ -18,16 +18,6 @@ When run cmake manually specify C and C++ compiler:
 
 `cmake . -DCMAKE_C_COMPILER=gcc-7 -DCMAKE_CXX_COMPILER=g++-7`
 
-### Boost
-
-```
-wget https://dl.bintray.com/boostorg/release/1.67.0/source/boost_1_67_0.tar.bz2
-tar xvfj boost_1_67_0.tar.bz2
-cd boost_1_67_0
-./bootstrap.sh --with-libraries=system
-./b2
-```
-
 ### Old Debian/Ubuntu
 
 The build requires CMake 3.0+. If the default cmake of your distribution is older try to install the cmake3 package and use cmake3 command instead.
@@ -40,11 +30,9 @@ The build requires CMake 3.0+. If the default cmake of your distribution is olde
 ```
 git clone https://github.com/Bendr0id/xmrigCC.git
 cd xmrigCC
-cmake . -DBOOST_ROOT=~/boost_1_67_0
+cmake .
 make
 ```
-Please replace:
-- **"BOOST_ROOT"** path with the path where you builded boost.
 
 
 ### Optional: Static build
@@ -52,14 +40,14 @@ Please replace:
 To build xmrigDaemon and xmrigMiner in a static way including TLS:
 
 ```
-cmake . -DUV_LIBRARY=/usr/lib/x86_64-linux-gnu/libuv.a -DOPENSSL_SSL_LIBRARY=/usr/lib/x86_64-linux-gnu/libssl.a -DOPENSSL_CRYPTO_LIBRARY=/usr/lib/x86_64-linux-gnu/libcrypto.a -DBOOST_ROOT=~/boost_1_67_0 -DWITH_CC_SERVER=OFF -DWITH_HTTPD=OFF
+cmake . -DUV_LIBRARY=/usr/lib/x86_64-linux-gnu/libuv.a -DOPENSSL_SSL_LIBRARY=/usr/lib/x86_64-linux-gnu/libssl.a -DOPENSSL_CRYPTO_LIBRARY=/usr/lib/x86_64-linux-gnu/libcrypto.a -DWITH_CC_SERVER=OFF -DWITH_HTTPD=OFF
 ```
 
 Please replace:
 - **"UV_LIBRARY"** path with the path to your static "libuv.a".
 - **"OPENSSL_SSL_LIBRARY"** path with the path to your static "libssl.a".
 - **"OPENSSL_CRYPTO_LIBRARY"** path with the path to your static "libcrypto.a".
-- **"BOOST_ROOT"** path with the path where you builded boost.
+
 
 **Static build of XMRigCCServer is currently not supported.**
 
@@ -67,6 +55,8 @@ Please replace:
 ## Additional CMake options:
 
 `-DWITH_LIBCPUID=ON/OFF`  to "Use Libcpuid" (default=ON)
+
+`-DWITH_AEON=ON/OFF`      for "CryptoNight-Lite support" (default=ON)
 
 `-DWITH_HTTPD=ON/OFF`     for "HTTP REST API" (default=OFF)
 
