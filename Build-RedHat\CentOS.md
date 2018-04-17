@@ -35,6 +35,16 @@ make install
 ```
 
 
+### Boost
+
+```
+wget https://dl.bintray.com/boostorg/release/1.67.0/source/boost_1_67_0.tar.bz2
+tar xvfj boost_1_67_0.tar.bz2
+cd boost_1_67_0
+./bootstrap.sh --with-libraries=system
+./b2
+```
+
 ### Optional GCC 7 (better performance)
 
 ```
@@ -56,9 +66,13 @@ When run cmake manually specify C and C++ compiler:
 ```
 git clone https://github.com/Bendr0id/xmrigCC.git
 cd xmrigCC
-cmake3 .
+cmake3 . -DBOOST_ROOT=~/boost_1_67_0
 make -j
 ```
+
+Please replace:
+- **"BOOST_ROOT"** path with the path where you builded boost.
+
 
 ### Optional: Static build
 
@@ -67,7 +81,7 @@ To build xmrigDaemon and xmrigMiner in a static way:
 ```
 yum install libuv-static
 
-cmake3 . -DCMAKE_C_COMPILER=/usr/local/bin/gcc -DCMAKE_CXX_COMPILER=/usr/local/bin/g++ -DUV_LIBRARY=/root/libuv/.libs/libuv.a -DOPENSSL_ROOT_DIR=/usr/local/openssl/ -DWITH_CC_SERVER=OFF -DWITH_HTTPD=OFF
+cmake3 . -DCMAKE_C_COMPILER=/usr/local/bin/gcc -DCMAKE_CXX_COMPILER=/usr/local/bin/g++ -DUV_LIBRARY=/root/libuv/.libs/libuv.a -DOPENSSL_ROOT_DIR=/usr/local/openssl/ -DBOOST_ROOT=~/boost_1_67_0 -DWITH_CC_SERVER=OFF -DWITH_HTTPD=OFF
 ```
 
 
@@ -75,6 +89,7 @@ Please replace:
 - **"UV_LIBRARY"** path with the path to your static "libuv.a".
 - **"OPENSSL_SSL_LIBRARY"** path with the path to your static "libssl.a".
 - **"OPENSSL_CRYPTO_LIBRARY"** path with the path to your static "libcrypto.a".
+- **"BOOST_ROOT"** path with the path where you builded boost.
 
 
 **Static build of XMRigCCServer is currently not supported.**
@@ -83,8 +98,6 @@ Please replace:
 ## Additional CMake options:
 
 `-DWITH_LIBCPUID=ON/OFF`  to "Use Libcpuid" (default=ON)
-
-`-DWITH_AEON=ON/OFF`      for "CryptoNight-Lite support" (default=ON)
 
 `-DWITH_HTTPD=ON/OFF`     for "HTTP REST API" (default=OFF)
 
