@@ -58,7 +58,7 @@ cd boost_1_67_0
 Go to the XMRigCC source folder and execute:
 
 ```
-cmake . -G "Unix Makefiles" -DUV_INCLUDE_DIR="c:\xmrigCC-deps\gcc\libuv\x64\include" -DUV_LIBRARY="c:\xmrigCC-deps\gcc\libuv\x64\lib\libuv.a" -DMHD_INCLUDE_DIR="c:\xmrigCC-deps\gcc\libmicrohttpd\x64\include" -DMHD_LIBRARY="c:\xmrigCC-deps\gcc\libmicrohttpd\x64\lib\libmicrohttpd.a" -DOPENSSL_INCLUDE_DIR="c:\xmrigCC-deps\gcc\openssl\x64\include" -DOPENSSL_ROOT_DIR="c:\xmrigCC-deps\gcc\openssl\x64\lib"  -DBOOST_ROOT="C:\boost_1_67_0" -DBoost_SYSTEM_LIBRARY="C:\boost_1_67_0\stage\lib\libboost_system-mgw73-mt-x64-1_67.a"
+cmake . -G "Unix Makefiles" -DUV_INCLUDE_DIR="c:\xmrigCC-deps\gcc\libuv\x64\include" -DUV_LIBRARY="c:\xmrigCC-deps\gcc\libuv\x64\lib\libuv.a" -DMHD_INCLUDE_DIR="c:\xmrigCC-deps\gcc\libmicrohttpd\x64\include" -DMHD_LIBRARY="c:\xmrigCC-deps\gcc\libmicrohttpd\x64\lib\libmicrohttpd.a" -DOPENSSL_INCLUDE_DIR="c:\xmrigCC-deps\gcc\openssl\x64\include" -DOPENSSL_ROOT_DIR="c:\xmrigCC-deps\gcc\openssl\x64\lib"  -DBOOST_ROOT="c:\msys64\home\user\boost_1_67_0" -DBoost_SYSTEM_LIBRARY="c:\msys64\home\user\boost_1_67_0\stage\lib\libboost_system-mgw73-mt-x64-1_67.a"
 make -j
 ```
 
