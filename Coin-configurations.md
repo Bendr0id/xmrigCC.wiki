@@ -15,7 +15,7 @@
 | **0** | Original PoW (V0)
 | **1** | PoW (V1) aka moneroV7
 | **IPBC** | Use for Interplanetary Broadcast Coin (IPBC)
-| **XLT** | Use for Stellite (XLT) V4+
+| **XTL** | Use for Stellite (XTL) V4+
 | **ALLOY** | Use for Alloy (XAO)
 
 
@@ -101,7 +101,7 @@ or
 
 
 
-### Stellite (XLT)
+### Stellite (XTL)
 
 Forked at block height 100800. 
 
