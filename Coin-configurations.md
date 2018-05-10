@@ -23,9 +23,9 @@
 
 ### Monero (XMR)
 
-Forked at block height 1546000
+Forked at block height 1546000 to v1.
 
-**Configuration:**
+**Miner configuration:**
 
 ```
 {
@@ -35,7 +35,7 @@ Forked at block height 1546000
     ...
 }
 ```
-or 
+**or**
 
 ```--algo=cryptonight --pow-variant=1```
 
@@ -43,9 +43,9 @@ or
 
 ### AEON
 
-Not yet forked.
+Not yet forked, still v0.
 
-**Configuration:**
+**Miner configuration:**
 
 ```
 {
@@ -55,17 +55,17 @@ Not yet forked.
     ...
 }
 ```
-or 
+**or**
 
 ```--algo=cryptonight-lite --pow-variant=0```
 
 
 
-### Sumokoin (SUMO)
+### Sumokoin (SUMO), Haven Protocol (XHV)
 
-Forked at block height 116520.
+Forked to cryptonight-heavy.
 
-**Configuration:**
+**Miner configuration:**
 
 ```
 {
@@ -75,7 +75,7 @@ Forked at block height 116520.
     ...
 }
 ```
-or 
+**or**
 
 ```--algo=cryptonight-heavy --pow-variant=-1```
 
@@ -83,9 +83,9 @@ or
 
 ### Turtlecoin (TRTL)
 
-Forked at block height 350000.
+Forked at block height 350000 to v1.
 
-**Configuration:**
+**Miner configuration:**
 
 ```
 {
@@ -95,7 +95,7 @@ Forked at block height 350000.
     ...
 }
 ```
-or 
+**or**
 
 ```--algo=cryptonight-lite --pow-variant=1```
 
@@ -103,11 +103,11 @@ or
 
 ### Stellite (XTL)
 
-Forked at block height 100800. 
+Forked at block height 100800 to v1.
 
-**After fork to V4 use "xtl" as pow-variant**
+**Stellite will fork soon to the "xtl" variant.**
 
-**Configuration:**
+**Miner configuration:**
 
 ```
 {
@@ -117,7 +117,7 @@ Forked at block height 100800.
     ...
 }
 ```
-or 
+**or**
 
 ```--algo=cryptonight --pow-variant=1```
 
@@ -125,41 +125,21 @@ or
 
 ### Graft (GRFT)
 
-Forked at block height 65110. 
+Forked at block height 65110 to v1.
 
-**Configuration:**
+**Miner configuration:**
 
 ```
 {
     ...
     "algo" : "cryptonight",
-    "pow-variant" : "1", // -1 (Autodetect will work too)
+    "pow-variant" : "-1", // 1 (Force to 1 will work too)
     ...
 }
 ```
-or 
+**or**
 
-```--algo=cryptonight --pow-variant=1```
-
-
-
-### Haven Protocol (XHV)
-
-Forked. 
-
-**Configuration:**
-
-```
-{
-    ...
-    "algo" : "cryptonight-heavy",
-    "pow-variant" : "-1", // Currently not used in cryptonight-heavy algo
-    ...
-}
-```
-or 
-
-```--algo=cryptonight-heavy --pow-variant=-1```
+```--algo=cryptonight --pow-variant=-1```
 
 
 
@@ -167,7 +147,7 @@ or
 
 Forked at block height 54881.
 
-**Configuration:**
+**Miner configuration:**
 
 ```
 {
@@ -177,29 +157,9 @@ Forked at block height 54881.
     ...
 }
 ```
-or 
+**or** 
 
 ```--algo=cryptonight-lite --pow-variant=ipbc```
-
-
-
-### Masari (MSR)
-
-Forked at block height 170000.
-
-**Configuration:**
-
-```
-{
-    ...
-    "algo" : "cryptonight",
-    "pow-variant" : "1",
-    ...
-}
-```
-or 
-
-```--algo=cryptonight --pow-variant=1```
 
 
 
@@ -207,7 +167,7 @@ or
 
 Forked.
 
-**Configuration:**
+**Miner configuration:**
 
 ```
 {
@@ -217,7 +177,44 @@ Forked.
     ...
 }
 ```
-or 
+**or**
 
 ```--algo=cryptonight --pow-variant=alloy```
 
+
+
+### Intense (ITNS), Fonero (FNO), Masari (MSR), ...
+
+Forked to v1.
+
+**Miner configuration:**
+
+```
+{
+    ...
+    "algo" : "cryptonight",
+    "pow-variant" : "1",
+    ...
+}
+```
+**or**
+
+```--algo=cryptonight --pow-variant=1```
+
+### Bitcoal (COAL), Dero, Electroneum (ETN), UltraNote (XUN), DinastyCoin (DCY), Karbo (KRB), Leviar (XLC), ... 
+
+Not forked yet, still v0.
+
+**Miner configuration:**
+
+```
+{
+    ...
+    "algo" : "cryptonight",
+    "pow-variant" : "0",
+    ...
+}
+```
+**or**
+
+```--algo=cryptonight --pow-variant=0```
