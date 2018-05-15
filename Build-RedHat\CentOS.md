@@ -76,7 +76,12 @@ Please replace:
 
 ### Optional: Static build (XMRigMiner and XMRigDaemon only)
 
-To build xmrigDaemon and xmrigMiner in a static way:
+1. Make sure you builded boost with static libs:
+```
+./b2 link=static runtime-link=static install
+```
+
+2. To build xmrigDaemon and xmrigMiner in a static way including TLS:
 
 ```
 yum install libuv-static
