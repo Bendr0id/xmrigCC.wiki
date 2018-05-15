@@ -49,7 +49,12 @@ Please replace:
 
 ### Optional: Static build (XMRigMiner and XMRigDaemon only)
 
-To build xmrigDaemon and xmrigMiner in a static way including TLS:
+1. Make sure you builded boost with static libs:
+```
+./b2 link=static runtime-link=static install
+```
+
+2. To build xmrigDaemon and xmrigMiner in a static way including TLS:
 
 ```
 cmake . -DUV_LIBRARY=/usr/lib/x86_64-linux-gnu/libuv.a -DOPENSSL_SSL_LIBRARY=/usr/lib/x86_64-linux-gnu/libssl.a -DOPENSSL_CRYPTO_LIBRARY=/usr/lib/x86_64-linux-gnu/libcrypto.a -DBOOST_ROOT=~/boost_1_67_0 -DWITH_CC_SERVER=OFF -DWITH_HTTPD=OFF
