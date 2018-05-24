@@ -84,7 +84,7 @@ Please replace:
 2. To build xmrigDaemon and xmrigMiner in a static way including TLS:
 
 ```
-yum install libuv-static
+yum install glibc-static libuv-static
 
 cmake3 . -DCMAKE_C_COMPILER=/usr/local/bin/gcc -DCMAKE_CXX_COMPILER=/usr/local/bin/g++ -DUV_LIBRARY=/root/libuv/.libs/libuv.a -DOPENSSL_ROOT_DIR=/usr/local/openssl/ -DBOOST_ROOT=~/boost_1_67_0 -DWITH_CC_SERVER=OFF -DWITH_HTTPD=OFF -DBUILD_STATIC=ON
 ```
