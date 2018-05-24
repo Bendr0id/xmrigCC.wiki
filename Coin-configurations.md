@@ -11,9 +11,9 @@
 
 | Pow-Variant | Info 
 | --- | --- |
-| **-1** | Autodetect PoW V0 and V1 based on block version
+| **auto** | Autodetect PoW V0 and V1 based on block version (-1 works aswell)
 | **0** | Original PoW (V0)
-| **1** | PoW (V1) aka moneroV7
+| **1** | PoW (V1) a.k.a moneroV7 a.k.a aeonv7
 | **IPBC** | Use for BitTube (TUBE) a.k.a Interplanetary Broadcast Coin (IPBC)
 | **XTL** | Use for Stellite (XTL) V4+
 | **ALLOY** | Use for Alloy (XAO)
