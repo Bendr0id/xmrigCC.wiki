@@ -14,7 +14,7 @@
 | **-1** | Autodetect PoW V0 and V1 based on block version
 | **0** | Original PoW (V0)
 | **1** | PoW (V1) aka moneroV7
-| **IPBC** | Use for Interplanetary Broadcast Coin (IPBC)
+| **IPBC** | Use for BitTube (TUBE) a.k.a Interplanetary Broadcast Coin (IPBC)
 | **XTL** | Use for Stellite (XTL) V4+
 | **ALLOY** | Use for Alloy (XAO)
 
@@ -25,7 +25,7 @@
 
 Forked at block height 1546000 to v1.
 
-**Miner configuration:**
+**Via Miner configuration:**
 
 ```
 {
@@ -39,13 +39,27 @@ Forked at block height 1546000 to v1.
 
 ```--algo=cryptonight --pow-variant=1```
 
+**Via Proxy (XMRig 2.6.2+) configuration:**
 
+```
+{
+    ...
+    "algo" : "cn",
+    ...
+    "pools": [
+    {
+        ...
+        "variant" : "1",
+        ...
+    }
+}
+```
 
 ### AEON
 
 Not yet forked, still v0.
 
-**Miner configuration:**
+**Via Miner configuration:**
 
 ```
 {
@@ -59,13 +73,27 @@ Not yet forked, still v0.
 
 ```--algo=cryptonight-lite --pow-variant=0```
 
+**Via Proxy (XMRig 2.6.2+) configuration:**
 
+```
+{
+    ...
+    "algo" : "cn-lite",
+    ...
+    "pools": [
+    {
+        ...
+        "variant" : "0",
+        ...
+    }
+}
+```
 
 ### Sumokoin (SUMO), Haven Protocol (XHV)
 
 Forked to cryptonight-heavy.
 
-**Miner configuration:**
+**Via Miner configuration:**
 
 ```
 {
@@ -79,13 +107,27 @@ Forked to cryptonight-heavy.
 
 ```--algo=cryptonight-heavy --pow-variant=-1```
 
+**Via Proxy (XMRig 2.6.2+) configuration:**
 
+```
+{
+    ...
+    "algo" : "cn-heavy",
+    ...
+    "pools": [
+    {
+        ...
+        "variant" : "-1",
+        ...
+    }
+}
+```
 
 ### Turtlecoin (TRTL)
 
 Forked at block height 350000 to v1.
 
-**Miner configuration:**
+**Via Miner configuration:**
 
 ```
 {
@@ -99,7 +141,21 @@ Forked at block height 350000 to v1.
 
 ```--algo=cryptonight-lite --pow-variant=1```
 
+**Via Proxy (XMRig 2.6.2+) configuration:**
 
+```
+{
+    ...
+    "algo" : "cn-lite",
+    ...
+    "pools": [
+    {
+        ...
+        "variant" : "1",
+        ...
+    }
+}
+```
 
 ### Stellite (XTL)
 
@@ -107,7 +163,7 @@ Forked at block height 100800 to v1.
 
 **Stellite will fork soon to the "xtl" variant.**
 
-**Miner configuration:**
+**Via Miner configuration:**
 
 ```
 {
@@ -121,13 +177,27 @@ Forked at block height 100800 to v1.
 
 ```--algo=cryptonight --pow-variant=1```
 
+**Via Proxy (XMRig 2.6.2+) configuration:**
 
+```
+{
+    ...
+    "algo" : "cn",
+    ...
+    "pools": [
+    {
+        ...
+        "variant" : "1",
+        ...
+    }
+}
+```
 
 ### Graft (GRFT)
 
 Forked at block height 65110 to v1.
 
-**Miner configuration:**
+**Via Miner configuration:**
 
 ```
 {
@@ -141,19 +211,33 @@ Forked at block height 65110 to v1.
 
 ```--algo=cryptonight --pow-variant=-1```
 
-
-
-### Interplanetary Broadcast Coin (IPBC)
-
-Forked at block height 54881.
-
-**Miner configuration:**
+**Via Proxy (XMRig 2.6.2+) configuration:**
 
 ```
 {
     ...
-    "algo" : "cryptonight-lite", // before XMRigCC 1.6.3 use "cryptonight-lite-ipbc" instead
-    "pow-variant" : "ipbc", // before XMRigCC 1.6.3 this parameter can be removed
+    "algo" : "cn",
+    ...
+    "pools": [
+    {
+        ...
+        "variant" : "-1",
+        ...
+    }
+}
+```
+
+### BitTube (TUBE) a.k.a Interplanetary Broadcast Coin (IPBC)
+
+Forked at block height 54881.
+
+**Via Miner configuration:**
+
+```
+{
+    ...
+    "algo" : "cryptonight-lite", // before XMRigCC v1.6.3 use "cryptonight-lite-ipbc" instead
+    "pow-variant" : "ipbc", // "tube" should work aswell, before XMRigCC v1.6.3 this parameter can be removed
     ...
 }
 ```
@@ -161,7 +245,21 @@ Forked at block height 54881.
 
 ```--algo=cryptonight-lite --pow-variant=ipbc```
 
+**Via Proxy (XMRig 2.6.2+) configuration:**
 
+```
+{
+    ...
+    "algo" : "cn-lite",
+    ...
+    "pools": [
+    {
+        ...
+        "variant" : "ipbc", // tube should work aswell
+        ...
+    }
+}
+```
 
 ### Alloy (XAO)
 
@@ -182,6 +280,21 @@ Forked.
 ```--algo=cryptonight --pow-variant=alloy```
 
 
+**Via Proxy (XMRig 2.6.2+) configuration:**
+
+```
+{
+    ...
+    "algo" : "cn",
+    ...
+    "pools": [
+    {
+        ...
+        "variant" : "alloy",
+        ...
+    }
+}
+```
 
 ### Intense (ITNS), Fonero (FNO), Masari (MSR), ...
 
@@ -201,6 +314,22 @@ Forked to v1.
 
 ```--algo=cryptonight --pow-variant=1```
 
+**Via Proxy (XMRig 2.6.2+) configuration:**
+
+```
+{
+    ...
+    "algo" : "cn",
+    ...
+    "pools": [
+    {
+        ...
+        "variant" : "1",
+        ...
+    }
+}
+```
+
 ### Bitcoal (COAL), Dero, Electroneum (ETN), UltraNote (XUN), DinastyCoin (DCY), Karbo (KRB), Leviar (XLC), ... 
 
 Not forked yet, still v0.
@@ -218,3 +347,19 @@ Not forked yet, still v0.
 **or**
 
 ```--algo=cryptonight --pow-variant=0```
+
+**Via Proxy (XMRig 2.6.2+) configuration:**
+
+```
+{
+    ...
+    "algo" : "cn",
+    ...
+    "pools": [
+    {
+        ...
+        "variant" : "0",
+        ...
+    }
+}
+```
