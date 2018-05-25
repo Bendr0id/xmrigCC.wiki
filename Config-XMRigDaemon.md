@@ -6,7 +6,7 @@ In this case just point the url to localhost like in the config below
 * XMRigDaemon will automatically connect every 10s to the XMRigCCServer and publish its results to it. 
 After that it will check for an outstanding command, which will be immediately executed
 
-**A detailed coin configuration guide you can find [here](https://github.com/Bendr0id/xmrigCC/wiki/Coin-configurations).
+**A detailed coin configuration guide you can find [here](https://github.com/Bendr0id/xmrigCC/wiki/Coin-configurations).**
 
 ## XMRigDaemon config
 ```
