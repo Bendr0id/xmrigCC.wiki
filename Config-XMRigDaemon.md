@@ -6,27 +6,25 @@ In this case just point the url to localhost like in the config below
 * XMRigDaemon will automatically connect every 10s to the XMRigCCServer and publish its results to it. 
 After that it will check for an outstanding command, which will be immediately executed
 
+**A detailed coin configuration guide you can find [here](https://github.com/Bendr0id/xmrigCC/wiki/Coin-configurations).
+
 ## XMRigDaemon config
 ```
 {
-    "algo": "cryptonight",                      // cryptonight (default) or cryptonight-lite
-    "av": null,                                 // DEPRECATED: algorithm variation, (0 auto,
-                                                //                                   1 -> (aesni=1, multihash-factor=1),
-                                                //                                   2 -> (aesni=1, multihash-factor=2),
-                                                //                                   3 -> (aesni=2, multihash-factor=1),
-                                                //                                   4 -> (aesni=2, multihash-factor=2))
+    "algo": "cryptonight",                      // cryptonight (default), cryptonight-lite or cryptopnight-heavy
     "aesni": 0,                                 // selection of AES-NI mode (0 auto, 1 on, 2 off)
     "threads": 0,                               // number of miner threads (not set or 0 enables automatic selection of optimal thread count)
-    "force-pow-version" : 0,                    // force to use specific PoW variation (default: 0 POW_AUTODETECT, 1 POW_V1, 2 POW_V2)     
     "multihash-factor": 0,                      // number of hash blocks to process at a time (not set or 0 enables automatic selection of optimal number of hash blocks)
     "multihash-thread-mask" : null,             // for multihash-factors>0 only, limits multihash to given threads (mask), mask "0x3" means run multihash on thread 0 and 1 only (default: all threads)
+    "pow-variant" : "auto",                     // specificy the PoW variat to use: -> auto (default), 0 (v0), 1 (v1, aka monerov7, aeonv7), ipbc (tube), alloy, xtl (including autodetect for v5)
+                                                // for further help see: https://github.com/Bendr0id/xmrigCC/wiki/Coin-configurations
     "background": false,                        // true to run the miner in the background (Windows only, for *nix plase use screen/tmux or systemd service instead)
     "colors": true,                             // false to disable colored output
     "cpu-affinity": null,                       // set process affinity to CPU core(s), mask "0x3" for cores 0 and 1
     "cpu-priority": null,                       // set process priority (0 idle, 2 normal to 5 highest)
     "donate-level": 5,                          // donate level, mininum 1%
     "log-file": null,                           // log all output to a file, example: "c:/some/path/xmrig.log"
-    "max-cpu-usage": 75,                        // maximum CPU usage for automatic mode, usually limiting factor is CPU cache not this option.
+    "max-cpu-usage": 100,                       // maximum CPU usage for automatic mode, usually limiting factor is CPU cache not this option.
     "print-time": 60,                           // print hashrate report every N seconds
     "retries": 5,                               // number of times to retry before switch to backup server
     "retry-pause": 5,                           // time to pause between retries
@@ -42,11 +40,6 @@ After that it will check for an outstanding command, which will be immediately e
             "nicehash": false                   // enable nicehash/xmrig-proxy support
         }
     ],
-    "api": {
-        "port": 0,                              // port for the miner API https://github.com/xmrig/xmrig/wiki/API
-        "access-token": null,                   // access token for API
-        "worker-id": null                       // custom worker-id for API
-    },
     "cc-client": {
         "url": "localhost:3344",                // url of the CC Server (ip:port)
         "use-tls" : false,                      // enable tls for CC communication (needs to be enabled on CC Server too)
