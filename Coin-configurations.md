@@ -57,7 +57,7 @@ Forked at block height 1546000 to v1.
 
 ### AEON
 
-Not yet forked, still v0.
+Forked at block height: 963500 to v1.
 
 **Via Miner configuration:**
 
@@ -65,13 +65,13 @@ Not yet forked, still v0.
 {
     ...
     "algo" : "cryptonight-lite",
-    "pow-variant" : "0", // -1 (Autodetect will work too)
+    "pow-variant" : "1", // -1 (Autodetect will work too)
     ...
 }
 ```
 **or**
 
-```--algo=cryptonight-lite --pow-variant=0```
+```--algo=cryptonight-lite --pow-variant=1```
 
 **Via Proxy (XMRig 2.6.2+) configuration:**
 
@@ -83,7 +83,7 @@ Not yet forked, still v0.
     "pools": [
     {
         ...
-        "variant" : "0",
+        "variant" : "1",
         ...
     }
 }
