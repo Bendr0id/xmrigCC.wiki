@@ -5,7 +5,7 @@
 | --- | --- |
 | **cryptonight** | **2MB** Scratchpad, used by Monero, Stellite, GRAFT, Masari and others
 | **cryptonight-lite** | **1MB** Scratchpad, used by AEON, TURTLE, IPBC and others
-| **cryptonight-heavy** | **4MB** Scratchpad, used by SUMO, HAVEN and others
+| **cryptonight-heavy** | **4MB** Scratchpad, used by LOKI, RYO, HAVEN and others
 
 ### "pow-variant"
 
@@ -14,9 +14,11 @@
 | **auto** | Autodetect PoW V0 and V1 based on block version (-1 works aswell)
 | **0** | Original PoW (V0)
 | **1** | PoW (V1) a.k.a moneroV7 a.k.a aeonv7, nicehash(cryptonightv7)
-| **IPBC** | Use for BitTube (TUBE) a.k.a Interplanetary Broadcast Coin (IPBC)
-| **XTL** | Use for Stellite (XTL) V4+
-| **ALLOY** | Use for Alloy (XAO)
+| **ipbc** | Use for BitTube (TUBE) a.k.a Interplanetary Broadcast Coin (IPBC)
+| **xtl** | Use for Stellite (XTL) V4+
+| **alloy** | Use for Alloy (XAO)
+| **msr** | Use for Masari (MSR)
+| **xhv** | Use for Haven Protocol (XHV)
 
 
 ## Coin configurations
@@ -89,7 +91,7 @@ Forked at block height: 963500 to v1.
 }
 ```
 
-### Sumokoin (SUMO), Haven Protocol (XHV)
+### Loki (LOKI), Ryo (RYO)
 
 Forked to cryptonight-heavy.
 
@@ -122,6 +124,41 @@ Forked to cryptonight-heavy.
     }
 }
 ```
+
+### Haven Protocol (XHV)
+
+Forked to cryptonight-heavy XHV at block 89200.
+
+**Via Miner configuration:**
+
+```
+{
+    ...
+    "algo" : "cryptonight-heavy",
+    "pow-variant" : "xhv",
+    ...
+}
+```
+**or**
+
+```--algo=cryptonight-heavy --pow-variant=xhv```
+
+**Via Proxy (XMRig 2.6.2+) configuration:**
+
+```
+{
+    ...
+    "algo" : "cn-heavy",
+    ...
+    "pools": [
+    {
+        ...
+        "variant" : "xhv",
+        ...
+    }
+}
+```
+
 
 ### Turtlecoin (TRTL)
 
@@ -296,7 +333,7 @@ Forked.
 }
 ```
 
-### Intense (ITNS), Fonero (FNO), Masari (MSR), ...
+### Intense (ITNS), Fonero (FNO), Electroneum (ETN) ...
 
 Forked to v1.
 
@@ -330,7 +367,41 @@ Forked to v1.
 }
 ```
 
-### Bitcoal (COAL), Dero, Electroneum (ETN), UltraNote (XUN), DinastyCoin (DCY), Karbo (KRB), Leviar (XLC), ... 
+### Masari (MSR)
+
+Forked to monerov7. Will fork to its own v7 soon.
+
+**Miner configuration:**
+
+```
+{
+    ...
+    "algo" : "cryptonight",
+    "pow-variant" : "msr", // if you this, it will autodetect the upcoming fork
+    ...
+}
+```
+**or**
+
+```--algo=cryptonight --pow-variant=msr```
+
+**Via Proxy (XMRig 2.6.2+) configuration:**
+
+```
+{
+    ...
+    "algo" : "cn",
+    ...
+    "pools": [
+    {
+        ...
+        "variant" : "msr",
+        ...
+    }
+}
+```
+
+### Sumokoin (SUMO), Bitcoal (COAL), Dero, UltraNote (XUN), DinastyCoin (DCY), Karbo (KRB), Leviar (XLC), ... 
 
 Not forked yet, still v0.
 
