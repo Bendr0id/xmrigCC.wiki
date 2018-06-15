@@ -18,6 +18,11 @@ When run cmake manually specify C and C++ compiler:
 
 `cmake . -DCMAKE_C_COMPILER=gcc-7 -DCMAKE_CXX_COMPILER=g++-7`
 
+**And make sure you build boost with the same gcc:**
+
+`./b2 --toolset=gcc-7`
+
+
 ### Boost
 
 ```
