@@ -44,6 +44,9 @@ cd boost_1_67_0
 ./bootstrap.sh --with-libraries=system
 ./b2
 ```
+When you plan to use gcc-7 do:
+
+`./b2 --toolset=gcc-7`
 
 ### Optional GCC 7 (better performance)
 
