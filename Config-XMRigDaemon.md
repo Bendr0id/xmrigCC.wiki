@@ -11,14 +11,6 @@ After that it will check for an outstanding command, which will be immediately e
 ## XMRigDaemon config
 ```
 {
-    "algo": "cryptonight",                      // cryptonight (default), cryptonight-lite or cryptopnight-heavy
-    "aesni": 0,                                 // selection of AES-NI mode (0 auto, 1 on, 2 off)
-    "threads": 0,                               // number of miner threads (not set or 0 enables automatic selection of optimal thread count)
-    "multihash-factor": 0,                      // number of hash blocks to process at a time (not set or 0 enables automatic selection of optimal number of hash blocks)
-    "multihash-thread-mask" : null,             // for multihash-factors>0 only, limits multihash to given threads (mask), mask "0x3" means run multihash on thread 0 and 1 only (default: all threads)
-    "pow-variant" : "auto",                     // specificy the PoW variat to use: -> auto (default), 0 (v0), 1 (v1, aka monerov7, aeonv7), ipbc (tube), alloy, xtl (including autodetect for v5)
-                                                // for further help see: https://github.com/Bendr0id/xmrigCC/wiki/Coin-configurations
-{
     "algo": "cryptonight",                      // cryptonight (default), cryptonight-lite or cryptonight-heavy
     "aesni": 0,                                 // selection of AES-NI mode (0 auto, 1 on, 2 off)
     "threads": 0,                               // number of miner threads (not set or 0 enables automatic selection of optimal thread count)
