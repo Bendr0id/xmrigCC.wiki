@@ -18,6 +18,14 @@ After that it will check for an outstanding command, which will be immediately e
     "multihash-thread-mask" : null,             // for multihash-factors>0 only, limits multihash to given threads (mask), mask "0x3" means run multihash on thread 0 and 1 only (default: all threads)
     "pow-variant" : "auto",                     // specificy the PoW variat to use: -> auto (default), 0 (v0), 1 (v1, aka monerov7, aeonv7), ipbc (tube), alloy, xtl (including autodetect for v5)
                                                 // for further help see: https://github.com/Bendr0id/xmrigCC/wiki/Coin-configurations
+{
+    "algo": "cryptonight",                      // cryptonight (default), cryptonight-lite or cryptonight-heavy
+    "aesni": 0,                                 // selection of AES-NI mode (0 auto, 1 on, 2 off)
+    "threads": 0,                               // number of miner threads (not set or 0 enables automatic selection of optimal thread count)
+    "multihash-factor": 0,                      // number of hash blocks to process at a time (not set or 0 enables automatic selection of optimal number of hash blocks)
+    "multihash-thread-mask" : null,             // for multihash-factors>0 only, limits multihash to given threads (mask), mask "0x3" means run multihash on thread 0 and 1 only (default: all threads)
+    "pow-variant" : "auto",                     // specificy the PoW variat to use: -> auto (default), 0 (v0), 1 (v1, aka monerov7, aeonv7), ipbc (tube), alloy, xtl (including autodetect for v5)
+                                                // for further help see: https://github.com/Bendr0id/xmrigCC/wiki/Coin-configurations
     "background": false,                        // true to run the miner in the background (Windows only, for *nix plase use screen/tmux or systemd service instead)
     "colors": true,                             // false to disable colored output
     "cpu-affinity": null,                       // set process affinity to CPU core(s), mask "0x3" for cores 0 and 1
@@ -45,7 +53,9 @@ After that it will check for an outstanding command, which will be immediately e
         "use-tls" : false,                      // enable tls for CC communication (needs to be enabled on CC Server too)
         "access-token": "mySecret",             // access token for CC Server (has to be the same in config_cc.json)
         "worker-id": null,                      // custom worker-id for CC Server (otherwise hostname is used)
-        "update-interval-s": 10                 // status update interval in seconds (default: 10 min: 1)
+        "update-interval-s": 10,                // status update interval in seconds (default: 10 min: 1)
+        "use-remote-logging" : true,            // enable remote logging on CC Server
+        "remote-logging-max-rows" : 20          // maximum last n-log rows to send CC Server
     }
 }
 ```
