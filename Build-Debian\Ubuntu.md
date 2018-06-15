@@ -33,6 +33,10 @@ cd boost_1_67_0
 ./b2
 ```
 
+When you plan to use gcc-7 do:
+
+`./b2 --toolset=gcc-7`
+
 ### Old Debian/Ubuntu
 
 The build requires CMake 3.0+. If the default cmake of your distribution is older try to install the cmake3 package and use cmake3 command instead.
