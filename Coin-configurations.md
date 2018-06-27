@@ -230,6 +230,38 @@ Forked at block height 100800 to v1.
 }
 ```
 
+### Arto (RTO)
+
+**Via Miner configuration:**
+
+```
+{
+    ...
+    "algo" : "cryptonight",
+    "pow-variant" : "rto",
+    ...
+}
+```
+**or**
+
+```--algo=cryptonight --pow-variant=rto```
+
+**Via Proxy (XMRig 2.6.2+) configuration:**
+
+```
+{
+    ...
+    "algo" : "cn",
+    ...
+    "pools": [
+    {
+        ...
+        "variant" : "rto",
+        ...
+    }
+}
+```
+
 ### Graft (GRFT)
 
 Forked at block height 65110 to v1.
