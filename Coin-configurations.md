@@ -4,8 +4,8 @@
 | Algo | Info 
 | --- | --- |
 | **cryptonight** | **2MB** Scratchpad, used by Monero, Stellite, GRAFT, Masari and others
-| **cryptonight-lite** | **1MB** Scratchpad, used by AEON, TURTLE, TUBE and others
-| **cryptonight-heavy** | **4MB** Scratchpad, used by LOKI, RYO, HAVEN and others
+| **cryptonight-lite** | **1MB** Scratchpad, used by AEON, TURTLE and others
+| **cryptonight-heavy** | **4MB** Scratchpad, used by LOKI, RYO, HAVEN, TUBE and others
 
 ### "pow-variant"
 
@@ -298,38 +298,26 @@ Forked at block height 65110 to v1.
 
 ### BitTube (TUBE) a.k.a Interplanetary Broadcast Coin (IPBC)
 
-**Will fork on block height 110000, make sure to update to XMRigCC 1.6.5+. And use "algo" : "cryptonight-heavy" after fork**
-
-Forked at block height 54881.
+**Forked on block height 110000, make sure to update to XMRigCC 1.6.5+. And use "algo" : "cryptonight-heavy"**
 
 **Via Miner configuration:**
 
 ```
 {
     ...
-    "algo" : "cryptonight-lite", // before XMRigCC v1.6.3 use "cryptonight-lite-ipbc" instead
+    "algo" : "cryptonight-heavy", // Make sure you have XMRigCC v1.6.5+
     "pow-variant" : "tube", // "ipbc" should work aswell
     ...
 }
 ```
 **or** 
 
-```--algo=cryptonight-lite --pow-variant=ipbc```
+```--algo=cryptonight-heavy --pow-variant=ipbc```
 
 **Via Proxy (XMRig 2.6.2+) configuration:**
 
 ```
-{
-    ...
-    "algo" : "cn-lite",
-    ...
-    "pools": [
-    {
-        ...
-        "variant" : "ipbc", // tube should work aswell
-        ...
-    }
-}
+It's currently not supported by xmrig-proxy
 ```
 
 ### Alloy (XAO)
