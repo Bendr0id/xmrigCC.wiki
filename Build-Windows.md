@@ -124,7 +124,9 @@ msbuild xmrig.sln /p:Configuration=Release
 
 Please replace `xmrigCC-deps` with the folder where you extracted the dependencies or with your own library files.  Replace the BOOST_ROOT paths with the path where you installed Boost.
 
+## AMD GPU (OpenCL)
 
+Make sure you install the AMD APP SDK 3.0 before. Then follow the guide for [Microsoft Visual Studio 2017](https://github.com/Bendr0id/xmrigCC/wiki/Build-Windows/_edit#microsoft-visual-studio-2017) builds.
 
 ## Additional CMake options:
 
