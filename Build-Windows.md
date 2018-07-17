@@ -128,7 +128,7 @@ Please replace `xmrigCC-deps` with the folder where you extracted the dependenci
 
 Make sure you install the AMD APP SDK 3.0 before. 
 
-Then follow the guide for [Microsoft Visual Studio 2017](https://github.com/Bendr0id/xmrigCC/wiki/Build-Windows/_edit#microsoft-visual-studio-2017) builds.
+Then follow the guide for [Microsoft Visual Studio 2017](https://github.com/Bendr0id/xmrigCC/wiki/Build-Windows/#microsoft-visual-studio-2017) builds.
 
 ## Additional CMake options:
 
