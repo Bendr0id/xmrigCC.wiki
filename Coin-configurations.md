@@ -17,7 +17,7 @@
 | **ipbc** | Use for BitTube (TUBE) a.k.a Interplanetary Broadcast Coin (IPBC)
 | **xtl** | Use for Stellite (XTL) V4+
 | **alloy** | Use for Alloy (XAO)
-| **msr** | Use for Masari (MSR)
+| **msr** | Use for Masari (MSR) a.k.a cryptonight-fast
 | **xhv** | Use for Haven Protocol (XHV)
 | **rto** | Use for Arto (RTO)
 
@@ -391,7 +391,7 @@ Forked to v1.
 
 ### Masari (MSR)
 
-Forked to monerov7. Will fork to its own v7 soon.
+Forked to cryptonight-fast
 
 **Miner configuration:**
 
