@@ -75,7 +75,7 @@ response: (command can be: START / STOP / RESTART / UPDATE_CONFIG / SHUTDOWN)
  
 ### GET /admin/getClientConfig?clientId=TestClient
 
-This request will return the the current config which is set fpr the given clientId. If there is no client specific config, it will return the default_config.json
+This request will return the the current config which is set for the given clientId. If there is no client specific config, it will return the default_config.json
 
 request: 
 
@@ -87,6 +87,22 @@ response:
 {
        "a client config in json format"
 }
+```
+
+
+
+### GET /admin/getClientLog?clientId=TestClient
+
+This request will return the the current client log which is stored on the server for the given clientId.
+The number of maximum stored lines of log per miner can be configured in the XMRigCCServer config or via cmd parameter.
+
+request: 
+
+```curl -H "Content-Type: application/json" -X GET http://admin:pass@127.0.0.1:3344/admin/getClientLog?clientId=TestClient```
+    
+response:
+```
+{"client_log":"n-rows of client log delimited by \n"}
 ```
 
 
