@@ -13,7 +13,7 @@ Some infos to help you to choose the right build system:
 
 **Prebuilded dependencies:**
 
-https://github.com/Bendr0id/xmrigCC-deps/releases/download/v2/xmrigCC-deps.zip
+https://github.com/Bendr0id/xmrigCC-deps/releases/download/v3/xmrigCC-deps.zip
 
 **CMake 3.11+ (Needed for MSVC Builds):**
 
@@ -103,9 +103,9 @@ Please replace `xmrigCC-deps` with the folder where you extracted the dependenci
 
 ## Microsoft Visual Studio 2017
 
-**Make sure you have the latest CMake (3.11+) and a clean builder and make sure you use the latest xmrigCC-deps (v2)**
+**Make sure you have the latest CMake (3.11+) and a clean builder and make sure you use the latest xmrigCC-deps (v3)**
 
-**If you have compile issues saying that the any of the used libraries is incompatible, either update your Visual Studio or use the xmrigCC-deps (v1).**
+**If you have compile issues saying that the any of the used libraries is incompatible, either update your Visual Studio or use the xmrigCC-deps (v2) or (v1).**
 
 After starting command prompt execute:
 
