@@ -1,7 +1,7 @@
 ## Build dependencides
 
 ```
-sudo apt-get install git build-essential cmake libuv1-dev libmicrohttpd-dev libssl-dev wget
+sudo apt-get install git build-essential cmake libuv1-dev libmicrohttpd-dev libssl-dev wget software-properties-common
 ```
 
 ### Optional gcc 7.1 (better performance)
