@@ -77,9 +77,11 @@ pacman -S make
 pacman -S mingw-w64-x86_64-cmake
 pacman -S mingw-w64-x86_64-pkg-config
 pacman -S wget tar bzip2
-**pacman -S openssl-devel**
+pacman -S openssl-devel
 pacman -Syu
 ```
+
+**pacman -S openssl-devel** Is added in this case.
 
 Build Boost:
 
@@ -113,9 +115,12 @@ pacman -S make
 pacman -S mingw-w64-i686-cmake
 pacman -S mingw-w64-i686-pkg-config
 pacman -S wget tar bzip2
-**pacman -S openssl-devel**
+pacman -S openssl-devel
 pacman -Syu
 ```
+
+**pacman -S openssl-devel** Is added in this case.
+
 
 Build Boost:
 
