@@ -14,6 +14,7 @@
 | **auto** | Autodetect PoW V0 and V1 based on block version (-1 works aswell)
 | **0** | Original PoW (V0)
 | **1** | PoW (V1) a.k.a moneroV7 a.k.a aeonv7, nicehash(cryptonightv7)
+| **2** | PoW (V2) a.k.a moneroV8, nicehash(cryptonightv8)
 | **ipbc** | Use for BitTube (TUBE) a.k.a Interplanetary Broadcast Coin (IPBC)
 | **xtl** | Use for Stellite (XTL) V4+
 | **alloy** | Use for Alloy (XAO)
@@ -25,7 +26,7 @@
 
 ### Monero (XMR)
 
-Forked at block height 1546000 to v1.
+**Will fork on block 1685555 (2018-10-18) to v2.**
 
 **Via Miner configuration:**
 
@@ -33,13 +34,13 @@ Forked at block height 1546000 to v1.
 {
     ...
     "algo" : "cryptonight",
-    "pow-variant" : "1", // -1 (Autodetect will work too)
+    "pow-variant" : "auto",
     ...
 }
 ```
 **or**
 
-```--algo=cryptonight --pow-variant=1```
+```--algo=cryptonight --pow-variant=auto```
 
 **Via Proxy (XMRig 2.6.2+) configuration:**
 
