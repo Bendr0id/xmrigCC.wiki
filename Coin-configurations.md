@@ -26,7 +26,7 @@
 
 ### Monero (XMR)
 
-**Will fork on block 1685555 (2018-10-18) to v2.**
+**Will fork on block 1685555 (2018-10-18) to v2. Make sure you update before to XMRigCC 1.8.+**
 
 **Via Miner configuration:**
 
