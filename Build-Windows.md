@@ -33,6 +33,8 @@ https://www.msys2.org/
 
 ## 64-bit build with MSYS2
 
+:warning: **If you upgraded your MSYS2 recently, it won't compile because of a newer version of GCC8.x You need to downgrade to GCC7.x to folow this guide.**
+
 After starting **mingw64.exe** install the following packages:
 
 ```
@@ -66,6 +68,7 @@ Please replace `xmrigCC-deps` with the folder where you extracted the dependenci
 
 ## 32-bit build with MSYS2 
 
+:warning: **If you upgraded your MSYS2 recently, it won't compile because of a newer version of GCC8.x You need to downgrade to GCC7.x to folow this guide.**
 
 After starting **mingw32.exe** install the following packages:
 
