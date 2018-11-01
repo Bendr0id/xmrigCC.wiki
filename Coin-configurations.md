@@ -161,9 +161,9 @@ Forked to cryptonight-heavy XHV at block 89200.
 ```
 
 
-### Turtlecoin (TRTL)
+### Turtlecoin (TRTL), UltraNote (XUN), Bitsum (BSM)
 
-Forked at block height 350000 to v1.
+Forked to v1.
 
 **Via Miner configuration:**
 
@@ -356,7 +356,7 @@ Forked.
 }
 ```
 
-### Intense (ITNS), Fonero (FNO), Electroneum (ETN) ...
+### Superior, Leviar, Fonero (FNO) ...
 
 Forked to v1.
 
@@ -424,7 +424,7 @@ Forked to cryptonight-fast
 }
 ```
 
-### Sumokoin (SUMO), Bitcoal (COAL), Dero, UltraNote (XUN), DinastyCoin (DCY), Karbo (KRB), Leviar (XLC), ... 
+### Electroneum (ETN), Sumokoin (SUMO), Bitcoal (COAL), Dero, DinastyCoin (DCY), Karbo (KRB), ... 
 
 Not forked yet, still v0.
 
