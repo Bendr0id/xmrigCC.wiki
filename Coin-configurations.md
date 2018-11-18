@@ -21,6 +21,7 @@
 | **msr** | Use for Masari (MSR) a.k.a cryptonight-fast
 | **xhv** | Use for Haven Protocol (XHV)
 | **rto** | Use for Arto (RTO)
+| **xfh** | Use for Freehaven Protocol (XFH)
 
 ## Coin configurations
 
@@ -155,6 +156,40 @@ Forked to cryptonight-heavy XHV at block 89200.
     {
         ...
         "variant" : "xhv",
+        ...
+    }
+}
+```
+
+### Freehaven Protocol (XFH)
+
+**Via Miner configuration:**
+
+```
+{
+    ...
+    "algo" : "cryptonight",
+    "pow-variant" : "xfh",
+    ...
+}
+```
+**or**
+
+```--algo=cryptonight --pow-variant=xfh```
+
+** NOT WORKING YET UNSUPPORTED **
+
+**Via Proxy (XMRig 2.8.+) configuration:**
+
+```
+{
+    ...
+    "algo" : "cn",
+    ...
+    "pools": [
+    {
+        ...
+        "variant" : "xfh",
         ...
     }
 }
