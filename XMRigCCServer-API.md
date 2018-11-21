@@ -112,7 +112,7 @@ This request will set the command for the given client. The client will execute 
 
 request: (command can be: START/STOP/RESTART/UPDATE_CONFIG/SHUTDOWN)
 
-```curl -H "Content-Type: application/json" -X POST -d '{"control_command":{"command":"QUIT"}}' http://admin:pass@127.0.0.1:3344/admin/setClientCommand?clientId=TestClient```
+```curl -H "Content-Type: application/json" -X POST -d '{"control_command":{"command":"STOP"}}' http://admin:pass@127.0.0.1:3344/admin/setClientCommand?clientId=TestClient```
     
 
 response:
