@@ -21,7 +21,7 @@
 | **msr** | Use for Masari (MSR) a.k.a cryptonight-fast
 | **xhv** | Use for Haven Protocol (XHV)
 | **rto** | Use for Arto (RTO)
-| **xfh** | Use for Freehaven Protocol (XFH)
+| **xfh** | Use for Freehaven Protocol (XFH/SWAP)
 
 ## Coin configurations
 
