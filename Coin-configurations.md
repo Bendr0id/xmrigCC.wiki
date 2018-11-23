@@ -55,7 +55,7 @@
     "pools": [
     {
         ...
-        "variant" : "-1", // put the right variant here, otherwise XMRigCC-amd will try to autodect. Make sure you keep the ""
+        "variant" : "auto", // put the right variant here, otherwise XMRigCC-amd will try to autodect. Make sure you keep the ""
         ...
     }
 }
@@ -108,7 +108,7 @@
     "pools": [
     {
         ...
-        "variant" : "-1", // put the right variant here, otherwise XMRigCC-amd will try to autodect. Make sure you keep the ""
+        "variant" : "auto", // put the right variant here, otherwise XMRigCC-amd will try to autodect. Make sure you keep the ""
         ...
     }
 }
@@ -161,7 +161,7 @@
     "pools": [
     {
         ...
-        "variant" : "-1", // put the right variant here, otherwise XMRigCC-amd will try to autodect. Make sure you keep the ""
+        "variant" : "auto", // put the right variant here, otherwise XMRigCC-amd will try to autodect. Make sure you keep the ""
         ...
     }
 }
