@@ -21,27 +21,49 @@
 | **msr** | Use for Masari (MSR) a.k.a cryptonight-fast
 | **xhv** | Use for Haven Protocol (XHV)
 | **rto** | Use for Arto (RTO)
-| **xfh** | Use for Freehaven Protocol (XFH/SWAP)
+| **xfh** | Use for Freehaven Protocol (XFH) a.k.a cryptonight-heavy-superfast
+
+**If your coin doesn't have an own variant the, variant is most propably "1" or "2"**
+
 
 ## Coin configurations
 
-### Monero (XMR)
+### Cryptonight (2MB Scratchpad) based coin:
 
-**Will fork on block 1685555 (2018-10-18) to v2. Make sure you update before to XMRigCC 1.8.+**
+**XMR, XTL, MSR, RTO, XFH, LETHEAN, GRAFT, ETN, SUMO, ...**
 
-**Via Miner configuration:**
+**XMRigCC (CPU version) Via Miner configuration:**
+
 
 ```
 {
     ...
     "algo" : "cryptonight",
-    "pow-variant" : "auto",
+    "pow-variant" : "auto", // put the right variant here, otherwise XMRigCC will try to autodect. Make sure you keep the ""
     ...
 }
 ```
-**or**
 
-```--algo=cryptonight --pow-variant=auto```
+**XMRigCC-amd (GPU version) Via Miner configuration:**
+
+
+```
+{
+    ...
+    "algo" : "cryptonight",
+    ...
+    "pools": [
+    {
+        ...
+        "variant" : "-1", // put the right variant here, otherwise XMRigCC-amd will try to autodect. Make sure you keep the ""
+        ...
+    }
+}
+```
+
+**Alternative with XMRig-proxy**
+
+```--algo=cryptonight --variant=auto```
 
 **Via Proxy (XMRig 2.6.2+) configuration:**
 
@@ -53,29 +75,48 @@
     "pools": [
     {
         ...
-        "variant" : "1",
+        "variant" : "auto",
         ...
     }
 }
 ```
 
-### AEON
+### Cryptonight-Lite (1MB Scratchpad) based coin:
 
-Forked at block height: 963500 to v1.
+**AEON, TRTL, IRD, ARQ, XUN, BSM, BTCN, ...**
 
-**Via Miner configuration:**
+**XMRigCC (CPU version) Via Miner configuration:**
+
 
 ```
 {
     ...
     "algo" : "cryptonight-lite",
-    "pow-variant" : "1", // -1 (Autodetect will work too)
+    "pow-variant" : "auto", // put the right variant here, otherwise XMRigCC will try to autodect. Make sure you keep the ""
     ...
 }
 ```
-**or**
 
-```--algo=cryptonight-lite --pow-variant=1```
+**XMRigCC-amd (GPU version) Via Miner configuration:**
+
+
+```
+{
+    ...
+    "algo" : "cryptonight-lite",
+    ...
+    "pools": [
+    {
+        ...
+        "variant" : "-1", // put the right variant here, otherwise XMRigCC-amd will try to autodect. Make sure you keep the ""
+        ...
+    }
+}
+```
+
+**Alternative with XMRig-proxy**
+
+```--algo=cryptonight-lite --variant=auto```
 
 **Via Proxy (XMRig 2.6.2+) configuration:**
 
@@ -87,29 +128,48 @@ Forked at block height: 963500 to v1.
     "pools": [
     {
         ...
-        "variant" : "1",
+        "variant" : "auto", // put the right variant here, otherwise XMRigCC-amd will try to autodect. Make sure you keep the ""
         ...
     }
 }
 ```
 
-### Loki (LOKI), Ryo (RYO)
+### Cryptonight-Heavy (4MB Scratchpad) based coin:
 
-Forked to cryptonight-heavy.
+**Haven, RYO, BLOC, TUBE, LOKI, NBR**
 
-**Via Miner configuration:**
+**XMRigCC (CPU version) Via Miner configuration:**
+
 
 ```
 {
     ...
     "algo" : "cryptonight-heavy",
-    "pow-variant" : "-1", // Currently not used in cryptonight-heavy algo
+    "pow-variant" : "auto", // put the right variant here, otherwise XMRigCC will try to autodect. Make sure you keep the ""
     ...
 }
 ```
-**or**
 
-```--algo=cryptonight-heavy --pow-variant=-1```
+**XMRigCC-amd (GPU version) Via Miner configuration:**
+
+
+```
+{
+    ...
+    "algo" : "cryptonight-heavy",
+    ...
+    "pools": [
+    {
+        ...
+        "variant" : "-1", // put the right variant here, otherwise XMRigCC-amd will try to autodect. Make sure you keep the ""
+        ...
+    }
+}
+```
+
+**Alternative with XMRig-proxy**
+
+```--algo=cryptonight-heavy --variant=auto```
 
 **Via Proxy (XMRig 2.6.2+) configuration:**
 
@@ -121,373 +181,7 @@ Forked to cryptonight-heavy.
     "pools": [
     {
         ...
-        "variant" : "-1",
-        ...
-    }
-}
-```
-
-### Haven Protocol (XHV)
-
-Forked to cryptonight-heavy XHV at block 89200.
-
-**Via Miner configuration:**
-
-```
-{
-    ...
-    "algo" : "cryptonight-heavy",
-    "pow-variant" : "xhv",
-    ...
-}
-```
-**or**
-
-```--algo=cryptonight-heavy --pow-variant=xhv```
-
-**Via Proxy (XMRig 2.6.2+) configuration:**
-
-```
-{
-    ...
-    "algo" : "cn-heavy",
-    ...
-    "pools": [
-    {
-        ...
-        "variant" : "xhv",
-        ...
-    }
-}
-```
-
-### Freehaven Protocol (XFH)
-
-**Via Miner configuration:**
-
-```
-{
-    ...
-    "algo" : "cryptonight",
-    "pow-variant" : "xfh",
-    ...
-}
-```
-**or**
-
-```--algo=cryptonight --pow-variant=xfh```
-
-** NOT WORKING YET UNSUPPORTED **
-
-**Via Proxy (XMRig 2.8.+) configuration:**
-
-```
-{
-    ...
-    "algo" : "cn",
-    ...
-    "pools": [
-    {
-        ...
-        "variant" : "xfh",
-        ...
-    }
-}
-```
-
-
-### Turtlecoin (TRTL), UltraNote (XUN), Bitsum (BSM)
-
-Forked to v1.
-
-**Via Miner configuration:**
-
-```
-{
-    ...
-    "algo" : "cryptonight-lite",
-    "pow-variant" : "1",
-    ...
-}
-```
-**or**
-
-```--algo=cryptonight-lite --pow-variant=1```
-
-**Via Proxy (XMRig 2.6.2+) configuration:**
-
-```
-{
-    ...
-    "algo" : "cn-lite",
-    ...
-    "pools": [
-    {
-        ...
-        "variant" : "1",
-        ...
-    }
-}
-```
-
-### Stellite (XTL)
-
-Forked at block height 100800 to v1.
-
-**Stellite will fork soon to the "xtl" variant.**
-
-**Via Miner configuration:**
-
-```
-{
-    ...
-    "algo" : "cryptonight",
-    "pow-variant" : "1", // use xtl after V4 fork
-    ...
-}
-```
-**or**
-
-```--algo=cryptonight --pow-variant=1```
-
-**Via Proxy (XMRig 2.6.2+) configuration:**
-
-```
-{
-    ...
-    "algo" : "cn",
-    ...
-    "pools": [
-    {
-        ...
-        "variant" : "1",
-        ...
-    }
-}
-```
-
-### Arto (RTO)
-
-**Via Miner configuration:**
-
-```
-{
-    ...
-    "algo" : "cryptonight",
-    "pow-variant" : "rto",
-    ...
-}
-```
-**or**
-
-```--algo=cryptonight --pow-variant=rto```
-
-**Via Proxy (XMRig 2.6.2+) configuration:**
-
-```
-{
-    ...
-    "algo" : "cn",
-    ...
-    "pools": [
-    {
-        ...
-        "variant" : "rto",
-        ...
-    }
-}
-```
-
-### Graft (GRFT)
-
-Forked at block height 65110 to v1.
-
-**Via Miner configuration:**
-
-```
-{
-    ...
-    "algo" : "cryptonight",
-    "pow-variant" : "-1", // 1 (Force to 1 will work too)
-    ...
-}
-```
-**or**
-
-```--algo=cryptonight --pow-variant=-1```
-
-**Via Proxy (XMRig 2.6.2+) configuration:**
-
-```
-{
-    ...
-    "algo" : "cn",
-    ...
-    "pools": [
-    {
-        ...
-        "variant" : "-1",
-        ...
-    }
-}
-```
-
-### BitTube (TUBE) a.k.a Interplanetary Broadcast Coin (IPBC)
-
-**Forked on block height 110000, make sure to update to XMRigCC 1.6.5+. And use "algo" : "cryptonight-heavy"**
-
-**Via Miner configuration:**
-
-```
-{
-    ...
-    "algo" : "cryptonight-heavy", // Make sure you have XMRigCC v1.6.5+
-    "pow-variant" : "tube", // "ipbc" should work aswell
-    ...
-}
-```
-**or** 
-
-```--algo=cryptonight-heavy --pow-variant=ipbc```
-
-**Via Proxy (XMRig 2.6.2+) configuration:**
-
-```
-It's currently not supported by xmrig-proxy
-```
-
-### Alloy (XAO)
-
-Forked.
-
-**Miner configuration:**
-
-```
-{
-    ...
-    "algo" : "cryptonight",
-    "pow-variant" : "alloy",
-    ...
-}
-```
-**or**
-
-```--algo=cryptonight --pow-variant=alloy```
-
-
-**Via Proxy (XMRig 2.6.2+) configuration:**
-
-```
-{
-    ...
-    "algo" : "cn",
-    ...
-    "pools": [
-    {
-        ...
-        "variant" : "alloy",
-        ...
-    }
-}
-```
-
-### Superior, Leviar, Fonero (FNO) ...
-
-Forked to v1.
-
-**Miner configuration:**
-
-```
-{
-    ...
-    "algo" : "cryptonight",
-    "pow-variant" : "1",
-    ...
-}
-```
-**or**
-
-```--algo=cryptonight --pow-variant=1```
-
-**Via Proxy (XMRig 2.6.2+) configuration:**
-
-```
-{
-    ...
-    "algo" : "cn",
-    ...
-    "pools": [
-    {
-        ...
-        "variant" : "1",
-        ...
-    }
-}
-```
-
-### Masari (MSR)
-
-Forked to cryptonight-fast
-
-**Miner configuration:**
-
-```
-{
-    ...
-    "algo" : "cryptonight",
-    "pow-variant" : "msr", // if you this, it will autodetect the upcoming fork
-    ...
-}
-```
-**or**
-
-```--algo=cryptonight --pow-variant=msr```
-
-**Via Proxy (XMRig 2.6.2+) configuration:**
-
-```
-{
-    ...
-    "algo" : "cn",
-    ...
-    "pools": [
-    {
-        ...
-        "variant" : "msr",
-        ...
-    }
-}
-```
-
-### Electroneum (ETN), Sumokoin (SUMO), Bitcoal (COAL), Dero, DinastyCoin (DCY), Karbo (KRB), ... 
-
-Not forked yet, still v0.
-
-**Miner configuration:**
-
-```
-{
-    ...
-    "algo" : "cryptonight",
-    "pow-variant" : "0",
-    ...
-}
-```
-**or**
-
-```--algo=cryptonight --pow-variant=0```
-
-**Via Proxy (XMRig 2.6.2+) configuration:**
-
-```
-{
-    ...
-    "algo" : "cn",
-    ...
-    "pools": [
-    {
-        ...
-        "variant" : "0",
+        "variant" : "auto", // put the right variant here, otherwise XMRigCC-amd will try to autodect. Make sure you keep the ""
         ...
     }
 }
