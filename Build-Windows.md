@@ -68,7 +68,7 @@ Please replace `xmrigCC-deps` with the folder where you extracted the dependenci
 
 ## 64-bit build with MSYS2 newer version / current (GCC8.2)
 
-:warning: *Latest GCC8.2 seems to be broken. Compile will work but self-test will fail. Downgrade to GCC 7.x *
+:warning: **Latest GCC 8.2 seems to be broken. Compile will work but self-test will fail. Downgrade to GCC 7.x **
 
 After starting **mingw64.exe** install the following packages:
 
@@ -146,7 +146,7 @@ Please replace `xmrigCC-deps` with the folder where you extracted the dependenci
 
 ## 32-bit build with MSYS2 newer version / current (GCC8.2)
 
-:warning: *Latest GCC8.2 seems to be broken. Compile will work but self-test will fail. Downgrade to GCC 7.x *
+:warning: **Latest GCC 8.2 seems to be broken. Compile will work but self-test will fail. Downgrade to GCC 7.x **
 
 After starting **mingw32.exe** install the following packages:
 
