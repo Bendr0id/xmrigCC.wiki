@@ -1,5 +1,7 @@
 ## Build dependencides
 
+:warning: **Latest GCC8.2 seems to be broken. Compile will work but self-test will fail. Downgrade to GCC 7.x**
+
 ```
 sudo apt-get install git build-essential cmake libuv1-dev libmicrohttpd-dev libssl-dev wget software-properties-common
 ```
