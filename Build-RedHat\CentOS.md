@@ -1,5 +1,8 @@
 ## Build dependencides
 
+:warning: **Latest GCC8.2 seems to be broken. Compile will work but self-test will fail. Downgrade to GCC 7.x**
+
+
 ```
 yum install libmpc-devel mpfr-devel gmp-devel libz-devel wget zlib-devel
 yum groupinstall 'Development Tools'
