@@ -10,6 +10,7 @@
 * [Config XMRigCCServer](https://github.com/Bendr0id/xmrigCC/wiki/Config-XMRigCCServer)
 * [Config XMRigDaemon](https://github.com/Bendr0id/xmrigCC/wiki/Config-XMRigDaemon)
 * [Config TLS](https://github.com/Bendr0id/xmrigCC/wiki/TLS)
+* [Config Push notifications](https://github.com/Bendr0id/xmrigCC/wiki/Setup-Pushover)
 * [Coin configurations](https://github.com/Bendr0id/xmrigCC/wiki/Coin-configurations)
 * [XMRigCCServer API](https://github.com/Bendr0id/xmrigCC/wiki/XMRigCCServer-API)
 * [XMRigCCServer Dashboard](https://github.com/Bendr0id/xmrigCC/wiki/XMRigCCServer-Dashboard)
