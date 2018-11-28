@@ -16,7 +16,7 @@ After that navigate to [Create an Application/API Token](https://pushover.net/ap
 
 Fill the form and feel free to use this icon:
 
-<img src="https://i.imgur.com/OVrfJAW.png" width="72" height="72"> [Download]( https://i.imgur.com/DzzAhap.png)</i>
+<img src="https://i.imgur.com/OVrfJAW.png" width="72" height="72"> [Download]( https://i.imgur.com/OVrfJAW.png)</i>
 
 
 ![Create Api Token/Key]( https://i.imgur.com/DzzAhap.png)
