@@ -1,4 +1,4 @@
-Find a howto here.
+Find a howto here:
 
 https://www.forsomedefinition.com/automation/creating-telegram-bot-notifications/
 
