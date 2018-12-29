@@ -7,7 +7,7 @@ Paste in your config and Press the **[Save As..]** button.
 ![Template Editor](https://i.imgur.com/81BXiC4.png)
 
 Give the config template a proper name and press the **[Save]** button
-For example: "8_vega64_xmr" (8x AMD Vega64 GPU configuration for SWAP)
+For example: "8_vega64_swap" (8x AMD Vega64 GPU configuration for SWAP)
 
 ![Save As Dialog](https://i.imgur.com/pEwi5Cs.png) 
 
