@@ -10,8 +10,10 @@
 * [Config XMRigCCServer](https://github.com/Bendr0id/xmrigCC/wiki/Config-XMRigCCServer)
 * [Config XMRigDaemon](https://github.com/Bendr0id/xmrigCC/wiki/Config-XMRigDaemon)
 * [Config TLS](https://github.com/Bendr0id/xmrigCC/wiki/TLS)
-* [Config Push notifications](https://github.com/Bendr0id/xmrigCC/wiki/Setup-Pushover)
+* [Config Pushover notifications](https://github.com/Bendr0id/xmrigCC/wiki/Setup-Pushover)
+* [Config Telegram notifications](https://github.com/Bendr0id/xmrigCC/wiki/Setup-Telegram)
 * [Coin configurations](https://github.com/Bendr0id/xmrigCC/wiki/Coin-configurations)
+* [Template Editor](https://github.com/Bendr0id/xmrigCC/wiki/Template-Editor)
 * [XMRigCCServer API](https://github.com/Bendr0id/xmrigCC/wiki/XMRigCCServer-API)
 * [XMRigCCServer Dashboard](https://github.com/Bendr0id/xmrigCC/wiki/XMRigCCServer-Dashboard)
 
