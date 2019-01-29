@@ -33,7 +33,7 @@ https://www.msys2.org/
 
 ## 64-bit build with MSYS2 older version (GCC7.3)
 
-**warning** **Make sure you use xmrigcc-deps v3.**
+:warning: **Make sure you use xmrigcc-deps v3.**
 
 After starting **mingw64.exe** install the following packages:
 
@@ -68,7 +68,7 @@ Please replace `xmrigCC-deps` with the folder where you extracted the dependenci
 
 ## 64-bit build with MSYS2 newer version / current (GCC8.2.1)
 
-**warning** **Make sure you use xmrigcc-deps v4.**
+:warning: **Make sure you use xmrigcc-deps v4.**
 
 After starting **mingw64.exe** install the following packages:
 
@@ -106,7 +106,7 @@ Please replace `xmrigCC-deps` with the folder where you extracted the dependenci
 
 ## 32-bit build with MSYS2 older version (GCC7)
 
-**warning** **Make sure you use xmrigcc-deps v3.**
+:warning: **Make sure you use xmrigcc-deps v3.**
 
 After starting **mingw32.exe** install the following packages:
 
@@ -146,7 +146,7 @@ Please replace `xmrigCC-deps` with the folder where you extracted the dependenci
 
 ## 32-bit build with MSYS2 newer version / current (GCC7.4)
 
-**warning** **Make sure you use xmrigcc-deps v4.**
+:warning: **Make sure you use xmrigcc-deps v4.**
 
 After starting **mingw32.exe** install the following packages:
 
