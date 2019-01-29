@@ -33,8 +33,6 @@ https://www.msys2.org/
 
 ## 64-bit build with MSYS2 older version (GCC7.3)
 
-:warning: **If you upgraded your MSYS2 recently, it won't compile because of a newer version of GCC8.2 You need to downgrade to GCC7.3 or you to folow the GCC8.2 guide.**
-
 After starting **mingw64.exe** install the following packages:
 
 ```
@@ -67,8 +65,6 @@ make -j
 Please replace `xmrigCC-deps` with the folder where you extracted the dependencies or with your own library files. Replace the Boost paths with the path where you builded Boost.
 
 ## 64-bit build with MSYS2 newer version / current (GCC8.2)
-
-:warning: **Latest GCC 8.2 seems to be broken. Compile will work but self-test will fail. Downgrade to GCC 7.x**
 
 After starting **mingw64.exe** install the following packages:
 
@@ -105,8 +101,6 @@ make -j
 Please replace `xmrigCC-deps` with the folder where you extracted the dependencies or with your own library files. Replace the Boost paths with the path where you builded Boost.
 
 ## 32-bit build with MSYS2 older version (GCC7)
-
-:warning: **If you upgraded your MSYS2 recently, it won't compile because of a newer version of GCC8.x You need to downgrade to GCC7.x or you to folow the GCC8 guide.**
 
 After starting **mingw32.exe** install the following packages:
 
@@ -145,8 +139,6 @@ make -j
 Please replace `xmrigCC-deps` with the folder where you extracted the dependencies or with your own library files. Replace the Boost paths with the path where you builded Boost.
 
 ## 32-bit build with MSYS2 newer version / current (GCC8.2)
-
-:warning: **Latest GCC 8.2 seems to be broken. Compile will work but self-test will fail. Downgrade to GCC 7.x**
 
 After starting **mingw32.exe** install the following packages:
 
