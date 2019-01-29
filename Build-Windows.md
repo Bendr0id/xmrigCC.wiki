@@ -13,7 +13,7 @@ Some infos to help you to choose the right build system:
 
 **Prebuilded dependencies:**
 
-https://github.com/Bendr0id/xmrigCC-deps/releases/download/v3/xmrigCC-deps.zip
+https://github.com/Bendr0id/xmrigCC-deps/releases/download/v4/xmrigCC-deps.zip
 
 **CMake 3.11+ (Needed for MSVC Builds):**
 
@@ -32,6 +32,8 @@ https://dl.bintray.com/boostorg/release/1.67.0/binaries/boost_1_67_0-msvc-14.1-6
 https://www.msys2.org/
 
 ## 64-bit build with MSYS2 older version (GCC7.3)
+
+**warning** **Make sure you use xmrigcc-deps v3.**
 
 After starting **mingw64.exe** install the following packages:
 
@@ -64,7 +66,9 @@ make -j
 
 Please replace `xmrigCC-deps` with the folder where you extracted the dependencies or with your own library files. Replace the Boost paths with the path where you builded Boost.
 
-## 64-bit build with MSYS2 newer version / current (GCC8.2)
+## 64-bit build with MSYS2 newer version / current (GCC8.2.1)
+
+**warning** **Make sure you use xmrigcc-deps v4.**
 
 After starting **mingw64.exe** install the following packages:
 
@@ -102,6 +106,8 @@ Please replace `xmrigCC-deps` with the folder where you extracted the dependenci
 
 ## 32-bit build with MSYS2 older version (GCC7)
 
+**warning** **Make sure you use xmrigcc-deps v3.**
+
 After starting **mingw32.exe** install the following packages:
 
 ```
@@ -138,7 +144,9 @@ make -j
 
 Please replace `xmrigCC-deps` with the folder where you extracted the dependencies or with your own library files. Replace the Boost paths with the path where you builded Boost.
 
-## 32-bit build with MSYS2 newer version / current (GCC8.2)
+## 32-bit build with MSYS2 newer version / current (GCC7.4)
+
+**warning** **Make sure you use xmrigcc-deps v4.**
 
 After starting **mingw32.exe** install the following packages:
 
@@ -167,7 +175,7 @@ Go to the XMRigCC source folder and execute:
 
 
 ```
-cmake . -G "Unix Makefiles" -DUV_INCLUDE_DIR="c:\xmrigCC-deps\gcc\libuv\x86\include" -DUV_LIBRARY="c:\xmrigCC-deps\gcc\libuv\x86\lib\libuv.a" -DMHD_INCLUDE_DIR="c:\xmrigCC-deps\gcc\libmicrohttpd\x86\include" -DMHD_LIBRARY="c:\xmrigCC-deps\gcc\libmicrohttpd\x86\lib\libmicrohttpd.a" -DBOOST_ROOT="C:\boost_1_67_0" -DBoost_SYSTEM_LIBRARY="C:\boost_1_67_0\stage\lib\libboost_system-mgw82-mt-x32-1_67.a"
+cmake . -G "Unix Makefiles" -DUV_INCLUDE_DIR="c:\xmrigCC-deps\gcc\libuv\x86\include" -DUV_LIBRARY="c:\xmrigCC-deps\gcc\libuv\x86\lib\libuv.a" -DMHD_INCLUDE_DIR="c:\xmrigCC-deps\gcc\libmicrohttpd\x86\include" -DMHD_LIBRARY="c:\xmrigCC-deps\gcc\libmicrohttpd\x86\lib\libmicrohttpd.a" -DBOOST_ROOT="C:\boost_1_67_0" -DBoost_SYSTEM_LIBRARY="C:\boost_1_67_0\stage\lib\libboost_system-mgw74-mt-x32-1_67.a"
 make -j
 ```
 
