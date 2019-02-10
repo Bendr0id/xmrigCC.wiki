@@ -12,9 +12,3 @@ To Enable the buttons, just select one or more miners. The command will be send 
 
 # XMRigCC Dashboard config editor
 ![XMRigCC Dashboard config Editor](https://i.imgur.com/Hp8Gx4C.png)
-
-TBD
-
-# XMRigCC Dashboard multi config editor
-
-TBD
