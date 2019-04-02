@@ -4,7 +4,7 @@
 
 * The specific config filename has to be in the format "hostname_config.json" or if you defined an alternative worker-id "myworkername_config.json". 
 
-* If you dont provide a client specific config, the default_config.json is transfered to the miner, if you trigger the "update" action via the Dashboard or the REST service. 
+* If you dont provide a client specific config, the default_miner_config.json is transfered to the miner, if you trigger the "update" action via the Dashboard or the REST service. 
 
 * The client will be automatically restarted, when the config is applied.
 
