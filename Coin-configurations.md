@@ -87,7 +87,7 @@
 
 ### Cryptonight-Lite (1MB Scratchpad) based coin:
 
-**AEON, TRTL, IRD, ARQ, XUN, BSM, BTCN, ...**
+**AEON, IRD, ARQ, XUN, BSM, BTCN, ...**
 
 **XMRigCC (CPU version) Via Miner configuration:**
 
