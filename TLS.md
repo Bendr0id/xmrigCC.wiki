@@ -24,13 +24,13 @@ sudo cp /etc/letsencrypt/live/yourdomain.com/fullchain.pem /path/to/xmrigCC/serv
 Make sure you enable tls and set the path to your cert/key file in your XMRigCCServer config: **(config_cc.json)**
 
 ```
- "cc-server": {
+{
 ...
         "use-tls" : true,
         "cert-file" : "server.pem",
         "key-file" : "server.key",
 ...
-    }
+}
 ```
 
 # XMRigCCMiner
