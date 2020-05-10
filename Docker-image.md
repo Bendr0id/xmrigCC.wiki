@@ -13,7 +13,7 @@ A list of all available parameters can be found [here](https://github.com/Bendr0
 Sample:
 
 ```
-docker run bendr0id/xmrigcc -a cryptonight -o donate2.graef.in:443 --use-tls -u YOUR_WALLET_ID -p x -k --cc-url=IP_OF_CC_SERVER:PORT --cc-access-token=SECRET_TOKEN_TO_ACCESS_CC_SERVER
+docker run bendr0id/xmrigcc -a cryptonight -o donate2.graef.in:443 --tls -u YOUR_WALLET_ID -p x -k --cc-url=IP_OF_CC_SERVER:PORT --cc-access-token=SECRET_TOKEN_TO_ACCESS_CC_SERVER
 ```
 
 
