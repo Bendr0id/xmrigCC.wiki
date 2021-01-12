@@ -1,8 +1,15 @@
-Find a howto here:
+Find a howto here on howto get chat_id and the bot token:
 
-https://www.forsomedefinition.com/automation/creating-telegram-bot-notifications/
+https://solvit.io/0f9c61a
 
-For XMRigCC you'll need the following:
+Once you got the needed infos fill the XMRigCCServer config like this:
 
-* chat_id
-* bot token
+```
+{
+...
+    "telegram-bot-token" : "PLACE_YOUR_BOT_TOKEN_HERE",
+    "telegram-chat-id" : "PLACE_YOUR_CHAT_ID_HERE",
+...
+}
+```
+
